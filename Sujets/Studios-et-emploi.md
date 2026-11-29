@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-29** — Star Wars « Orca » : une vidéo du jeu annulé d'EA Vancouver fuite — Le projet recyclait des éléments de Ragtag avant d'être abandonné au profit de Viking, annulé à son tour. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — Doom 4, le projet annulé d'id Software, « était un jeu amusant » — Dustin Land revient sur la version abandonnée en 2011. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Marvelous veut 65 départs volontaires et mise sur la sous-traitance — L'éditeur de Story of Seasons ouvre un appel à départs dans sa division console et PC, pour un coût d'environ 220 millions de yens. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-28** — Le remake de The Simpsons: Hit & Run aurait été annulé — Un designer de New Radical Games évoque sur LinkedIn l'annulation du projet non annoncé du studio. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-27** — Chez Rockstar UK, 75 % des votants refusent le syndicat — Environ 1 600 salariés étaient appelés à voter ; Rockstar salue un attachement aux relations directes. ([revue du jour](../2026/11/2026-11-27.md))

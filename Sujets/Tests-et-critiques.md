@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-29** — Queen's Domain, « le plus beau metroidvania jamais créé » selon PC Gamer — Test dithyrambique du metroidvania indépendant. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — Last Flag, shooter innovant victime de son échec commercial — PC Gamer salue ses points de contrôle, moins son tir. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Zero Parades: Director's Cut, captivant mais moins mordant que Disco Elysium — Push Square salue l'enquête d'espionnage de ZA/UM sur PS5. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-24** — World of Warcraft: Forever, le retour réussi du WoW de 2004 — PC Gamer salue un MMO lent et social, enrichi de nouvelles zones. ([revue du jour](../2026/11/2026-11-24.md))
 - **2026-11-22** — Suite : le « review bombing » de GTA 6 contamine Zelda — Des fans de GTA 6 font chuter la note utilisateurs d'Ocarina of Time de 9,6 à 8,9. ([revue du jour](../2026/11/2026-11-22.md))

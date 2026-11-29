@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-29** — Suite : Doug Bowser rejette la faute de son image IA sur un ami — L'ex-président de Nintendo of America dit qu'elle l'a fait sourire. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — Rayman : des remakes de Rayman 2 et 3 possibles, mais rien de prévu — Rayman Legends Retold offrira un costume Lapins crétins exclusif sur Switch 2. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Conker 64 ressurgit, Doug Bowser se moque des critiques de son image IA — Tim Stamper dévoile des archives du Conker 64 annulé ; l'ex-patron de Nintendo of America assume son image générée par IA. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-28** — Square Enix attribue en partie ses bons résultats à la Switch 2 — Le soutien à la console de Nintendo est cité parmi les moteurs de la hausse. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-27** — Pikmin 4 sur Switch 2 sera corrigé, Pokémon Champions s'associe à Pokémon GO — Patch promis contre les chargements, collaboration du 8 au 18 décembre et Splatoon 3 en 12.0.1. ([revue du jour](../2026/11/2026-11-27.md))

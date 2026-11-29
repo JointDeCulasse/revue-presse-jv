@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-29** — Skate abandonne les saisons, les passes et sa monnaie virtuelle — Full Circle supprime Tix et le passe de combat, la cinquième saison sera la dernière. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — Team Ninja dit utiliser l'IA pour le contrôle qualité, pas pour le game design — Kohei Shibata réserve aux humains les choix de conception de Nioh. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — Ginuwine sort un beat'em up conçu par IA contre Sony Music — Le chanteur y reprend ses bandes mères, avec des artistes recréés par IA. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — Japon : Atlus veut raccourcir l'attente entre deux Persona, le streaming en débat — Persona 7 ne devrait pas attendre dix ans ; le producteur de Danganronpa plaide pour des limites au streaming. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Suite : Ubisoft dément imposer l'IA générative à ses équipes — L'éditeur dit encourager ses développeurs à explorer l'IA sans obligation à l'échelle du groupe, malgré les témoignages de pression. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-28** — Ubisoft plaide la « vantardise commerciale » pour le « quadruple A » de Skull and Bones — Poursuivi au Kansas par un acheteur, l'éditeur estime que la formule d'Yves Guillemot relève de l'exagération publicitaire. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-28** — Square Enix attribue en partie ses bons résultats à la Switch 2 — Le président Takashi Kiryu crédite les portages Switch 2 dans la hausse des ventes et du résultat. ([revue du jour](../2026/11/2026-11-28.md))

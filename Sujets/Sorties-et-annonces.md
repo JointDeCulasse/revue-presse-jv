@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-29** — Skate abandonne les saisons, les passes et sa monnaie virtuelle — Les objets se gagneront via des objectifs « Bounty » et des mises à jour gratuites plus fréquentes. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — Alien: Isolation 2 : le xénomorphe restera impossible à tuer — Creative Assembly confirme l'alien invincible, même au cocktail Molotov, dans des niveaux extérieurs sous la tempête. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — The Eminence in Shadow: Phantom Echoes sortira le 13 mai 2027 — Le roguelite arrive sur PS5, Switch 2 et PC à 59,99 €. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — GTA 6 en bref : un système moral assumé, une faille à un million de dollars — Rockstar défend son « profil criminel », une astuce de duplication enrichit les joueurs. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Silksong : Sea of Sorrow sort le 11 décembre, gratuitement — La première grosse extension de Hollow Knight: Silksong est enfin datée. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-28** — Indé en bref : The Streamer's Alt Account Labyrinth daté, sélection Thanksgaming — Le dungeon-RPG sort le 29 janvier 2027 sur PC, sur Switch plus tard. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-27** — The Witcher 3 Remastered corrige un bug de loup-garou et rééquilibre les Signes — Le patch 5.02 corrige éclairage et saccades sur PS5 et affaiblit certains Signes. ([revue du jour](../2026/11/2026-11-27.md))

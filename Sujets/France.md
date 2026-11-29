@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-29** — Rayman : des remakes de Rayman 2 et 3 possibles, mais rien de prévu — Loïc Gounon attend l'accueil de Rayman Legends Retold avant d'aller plus loin. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Suite : Ubisoft dément imposer l'IA générative à ses équipes — Pas d'obligation à l'échelle du groupe selon l'éditeur, qui dit seulement encourager l'exploration. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-28** — Ubisoft plaide la « vantardise commerciale » pour le « quadruple A » de Skull and Bones — L'éditeur se défend dans une plainte de consommateur au Kansas. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-27** — Ubisoft veut faire de Rayman une star transmédia, la France part à la Gamescom Latam — Ambition transmédia avant Rayman Legends Retold, et délégation de studios français à São Paulo en avril 2027. ([revue du jour](../2026/11/2026-11-27.md))

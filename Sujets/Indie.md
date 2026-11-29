@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-29** — Queen's Domain, « le plus beau metroidvania jamais créé » selon PC Gamer — Un jeu de deux développeurs, une cinquantaine d'heures, quatre fins. ([revue du jour](../2026/11/2026-11-29.md))
+- **2026-11-29** — Last Flag, shooter innovant victime de son échec commercial — Night Street Games a stoppé le développement et licencié la moitié de l'équipe deux mois après la sortie. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Silksong : Sea of Sorrow sort le 11 décembre, gratuitement — Nouvelles zones océaniques, boss, outils et pêche, sur toutes les plateformes. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-28** — Team Cherry devient éditeur avec trois jeux australiens — Le label Team Cherry Presents accompagne Blokkan, Radio Rain et The Botanist and the Translator sur PC. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-28** — Indé en bref : The Streamer's Alt Account Labyrinth daté, sélection Thanksgaming — Sortie PC le 29 janvier 2027 et douze indés méconnus mis en avant par Kotaku. ([revue du jour](../2026/11/2026-11-28.md))
