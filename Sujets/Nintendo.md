@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-30** — Mouse Work, le pari Switch 2 de Nitrome — Un jeu jouable uniquement avec les Joy-Con 2 en mode souris. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-29** — Suite : Doug Bowser rejette la faute de son image IA sur un ami — L'ex-président de Nintendo of America dit qu'elle l'a fait sourire. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — Rayman : des remakes de Rayman 2 et 3 possibles, mais rien de prévu — Rayman Legends Retold offrira un costume Lapins crétins exclusif sur Switch 2. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Conker 64 ressurgit, Doug Bowser se moque des critiques de son image IA — Tim Stamper dévoile des archives du Conker 64 annulé ; l'ex-patron de Nintendo of America assume son image générée par IA. ([revue du jour](../2026/11/2026-11-28.md))

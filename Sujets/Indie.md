@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-30** — Mouse Work, le pari Switch 2 de Nitrome — Une aventure à mini-jeux en mode souris, héritière revendiquée de Snipperclips. ([revue du jour](../2026/11/2026-11-30.md))
+- **2026-11-30** — Suite : la bande-son de Queen's Domain, œuvre d'un compositeur débutant — 61 morceaux signés par le codéveloppeur Eric Berger. ([revue du jour](../2026/11/2026-11-30.md))
+- **2026-11-30** — Ratatan dépasse les 200 000 ventes — Le roguelike rythmique de TVT et Ratata Arts franchit le cap six semaines après sa version complète. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-29** — Queen's Domain, « le plus beau metroidvania jamais créé » selon PC Gamer — Un jeu de deux développeurs, une cinquantaine d'heures, quatre fins. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — Last Flag, shooter innovant victime de son échec commercial — Night Street Games a stoppé le développement et licencié la moitié de l'équipe deux mois après la sortie. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Silksong : Sea of Sorrow sort le 11 décembre, gratuitement — Nouvelles zones océaniques, boss, outils et pêche, sur toutes les plateformes. ([revue du jour](../2026/11/2026-11-28.md))

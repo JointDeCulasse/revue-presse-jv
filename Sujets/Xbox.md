@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-30** — Huit retraits et fermetures de serveurs prévus en décembre — NBA 2K25 ferme le 31 décembre, cinq jeux sous licence quittent le store. ([revue du jour](../2026/11/2026-11-30.md))
+- **2026-11-30** — Bethesda : « personne n'est forcé », Obsidian passe d'Avowed à Fallout — La présidente de Bethesda défend la stratégie maison après l'annulation de la suite d'Avowed. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-28** — Suite : Playtonic explique pourquoi Yooka-Laylee boude l'Xbox — Pas de Definitive Edition sur Xbox Series pour des raisons de coût et de technique. ([revue du jour](../2026/11/2026-11-28.md))
 - **2026-11-27** — Xbox promet de mieux signer ses jeux en 2027, Yooka-Laylee l'oublie — Matthew Ball annonce un correctif de marque en 2027 ; la Definitive Edition de Playtonic fait l'impasse sur Xbox. ([revue du jour](../2026/11/2026-11-27.md))
 - **2026-11-26** — Suite : The Witcher 4 sortira le même jour sur toutes les plateformes — Pas d'exclusivité temporaire PlayStation malgré l'accord avec Sony. ([revue du jour](../2026/11/2026-11-26.md))

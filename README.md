@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-11-30](2026/11/2026-11-30.md) — Bethesda assure que « personne n'est forcé » alors qu'Obsidian passe d'Avowed à Fallout · The Elder Scrolls 6: Sentinel en pleine production, sans date · Build A Rocket Boy poursuit un YouTuber qui craint de perdre sa maison
 - [2026-11-29](2026/11/2026-11-29.md) — Skate abandonne saisons, passes et monnaie virtuelle · PC Gamer sacre Queen's Domain « plus beau metroidvania jamais créé » · Une vidéo du Star Wars « Orca » annulé d'EA fuite
 - [2026-11-28](2026/11/2026-11-28.md) — Silksong : l'extension gratuite Sea of Sorrow sort le 11 décembre · Marvelous cherche 65 départs volontaires · Ubisoft dément imposer l'IA générative et défend le « quadruple A » de Skull and Bones
 - [2026-11-27](2026/11/2026-11-27.md) — Rockstar UK : 75 % des votants refusent le syndicat · GTA 6 bat des records physiques sans disque au Royaume-Uni et en France · Au Japon, GTA 6 fait passer la PS5 devant la Switch 2

@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-30** — Supermassive prépare une aventure d'horreur psychologique avec un « grand éditeur » — Une offre d'emploi révèle le projet, probablement sur une licence établie. ([revue du jour](../2026/11/2026-11-30.md))
+- **2026-11-30** — Build A Rocket Boy poursuit un YouTuber qui craint de perdre sa maison — Le studio de MindsEye, en redressement, attaque CyberBoi et compte se renflouer en poursuivant ses détracteurs. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-29** — Star Wars « Orca » : une vidéo du jeu annulé d'EA Vancouver fuite — Le projet recyclait des éléments de Ragtag avant d'être abandonné au profit de Viking, annulé à son tour. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — Doom 4, le projet annulé d'id Software, « était un jeu amusant » — Dustin Land revient sur la version abandonnée en 2011. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Marvelous veut 65 départs volontaires et mise sur la sous-traitance — L'éditeur de Story of Seasons ouvre un appel à départs dans sa division console et PC, pour un coût d'environ 220 millions de yens. ([revue du jour](../2026/11/2026-11-28.md))

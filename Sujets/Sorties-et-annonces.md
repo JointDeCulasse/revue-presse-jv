@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-30** — En bref : Dawn of War 4 en accès anticipé, Seasons of Books and Keys daté — Édition Commander jouable dès le 30 novembre, sortie le 3 décembre ; Seasons of Books and Keys le 28 janvier 2027. ([revue du jour](../2026/11/2026-11-30.md))
+- **2026-11-30** — Fatal Fury: City of the Wolves accueille Reina de Tekken le 17 décembre — Dernier personnage de la saison 3, une saison 4 est annoncée. ([revue du jour](../2026/11/2026-11-30.md))
+- **2026-11-30** — GTA 6 : Rockstar a entièrement réécrit la simulation des véhicules — Avions modélisés surface par surface, pilotage plus exigeant. ([revue du jour](../2026/11/2026-11-30.md))
+- **2026-11-30** — The Elder Scrolls 6: Sentinel est « en pleine production » — Todd Howard refuse toute fenêtre de sortie, l'essentiel de Bethesda Game Studios est sur le jeu. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-29** — Skate abandonne les saisons, les passes et sa monnaie virtuelle — Les objets se gagneront via des objectifs « Bounty » et des mises à jour gratuites plus fréquentes. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — Alien: Isolation 2 : le xénomorphe restera impossible à tuer — Creative Assembly confirme l'alien invincible, même au cocktail Molotov, dans des niveaux extérieurs sous la tempête. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — The Eminence in Shadow: Phantom Echoes sortira le 13 mai 2027 — Le roguelite arrive sur PS5, Switch 2 et PC à 59,99 €. ([revue du jour](../2026/11/2026-11-29.md))

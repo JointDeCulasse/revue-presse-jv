@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-11-30** — Bethesda : « personne n'est forcé », Obsidian passe d'Avowed à Fallout — Jill Braff défend une stratégie de qualité dans le Washington Post, l'avenir d'Arkane Lyon reste incertain. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-29** — Skate abandonne les saisons, les passes et sa monnaie virtuelle — Full Circle supprime Tix et le passe de combat, la cinquième saison sera la dernière. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — Team Ninja dit utiliser l'IA pour le contrôle qualité, pas pour le game design — Kohei Shibata réserve aux humains les choix de conception de Nioh. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — Ginuwine sort un beat'em up conçu par IA contre Sony Music — Le chanteur y reprend ses bandes mères, avec des artistes recréés par IA. ([revue du jour](../2026/11/2026-11-29.md))
