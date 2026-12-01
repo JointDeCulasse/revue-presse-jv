@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-01** — Arc Raiders : le JcE revient le 8 décembre avec Ceasefire — Embark en fait une condition de carte permanente après un test suivi par plus de 30 millions de parties. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Phantom Blade Zero : 4 millions de ventes et du nouveau contenu en préparation — S-GAME envisage d'en faire une série. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Fortnite Infinite succédera au chapitre 7 — Epic clôt le chapitre par un concert en jeu le 5 décembre. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — En bref : démo d'Attack on Titan 3, OverBlood remasterisé, DLC Jurassic World — La démo propose une création de personnage transférable vers le jeu du 10 décembre. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-30** — En bref : Dawn of War 4 en accès anticipé, Seasons of Books and Keys daté — Édition Commander jouable dès le 30 novembre, sortie le 3 décembre ; Seasons of Books and Keys le 28 janvier 2027. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-30** — Fatal Fury: City of the Wolves accueille Reina de Tekken le 17 décembre — Dernier personnage de la saison 3, une saison 4 est annoncée. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-30** — GTA 6 : Rockstar a entièrement réécrit la simulation des véhicules — Avions modélisés surface par surface, pilotage plus exigeant. ([revue du jour](../2026/11/2026-11-30.md))

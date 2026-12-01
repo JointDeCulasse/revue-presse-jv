@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-01** — Valve annule le Steam Next Fest de février 2027 — Un coup dur pour les indés qui comptaient sur la vitrine, reportée à juin 2027. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Probably Stolen, succès surprise sur Steam — Premier jeu de Questing Goose Studio, édité par tinyBuild, il a culminé à plus de 186 000 joueurs simultanés. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Devolver Direct : Volvy's Game Factory le 3 décembre — Nouvelle vitrine de l'éditeur à 14 h. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Suite : Ratatan revient finalement sur Switch 1 — Les versions Switch 1 et GOG sont de nouveau en développement. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-30** — Mouse Work, le pari Switch 2 de Nitrome — Une aventure à mini-jeux en mode souris, héritière revendiquée de Snipperclips. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-30** — Suite : la bande-son de Queen's Domain, œuvre d'un compositeur débutant — 61 morceaux signés par le codéveloppeur Eric Berger. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-30** — Ratatan dépasse les 200 000 ventes — Le roguelike rythmique de TVT et Ratata Arts franchit le cap six semaines après sa version complète. ([revue du jour](../2026/11/2026-11-30.md))

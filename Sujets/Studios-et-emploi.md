@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-01** — Yager (Dune: Awakening, Spec Ops: The Line) dépose le bilan — Le studio berlinois détenu par Tencent se déclare insolvable, l'avenir d'Exoborne reste flou. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Quantic Dream licencierait des développeurs de Star Wars Eclipse — Un plan de restructuration touche l'équipe après l'arrêt de Spellcaster Chronicles. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Suite : des salariés de Rockstar expliquent leur « non » au syndicat — 75,3 % des 1 544 votants ont refusé la reconnaissance de l'IWGB. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Les fans de BioWare archivent l'histoire du studio effacée par EA — Le mouvement #SaveMassEffect remet en ligne le BioWare Blog supprimé. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-30** — Supermassive prépare une aventure d'horreur psychologique avec un « grand éditeur » — Une offre d'emploi révèle le projet, probablement sur une licence établie. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-30** — Build A Rocket Boy poursuit un YouTuber qui craint de perdre sa maison — Le studio de MindsEye, en redressement, attaque CyberBoi et compte se renflouer en poursuivant ses détracteurs. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-29** — Star Wars « Orca » : une vidéo du jeu annulé d'EA Vancouver fuite — Le projet recyclait des éléments de Ragtag avant d'être abandonné au profit de Viking, annulé à son tour. ([revue du jour](../2026/11/2026-11-29.md))

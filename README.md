@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-12-01](2026/12/2026-12-01.md) — Valve annule le Steam Next Fest de février 2027, débordé par l'afflux de jeux · Yager, co-développeur de Dune: Awakening, dépose le bilan · GTA 6: The Album numéro un du Billboard 200
 - [2026-11-30](2026/11/2026-11-30.md) — Bethesda assure que « personne n'est forcé » alors qu'Obsidian passe d'Avowed à Fallout · The Elder Scrolls 6: Sentinel en pleine production, sans date · Build A Rocket Boy poursuit un YouTuber qui craint de perdre sa maison
 - [2026-11-29](2026/11/2026-11-29.md) — Skate abandonne saisons, passes et monnaie virtuelle · PC Gamer sacre Queen's Domain « plus beau metroidvania jamais créé » · Une vidéo du Star Wars « Orca » annulé d'EA fuite
 - [2026-11-28](2026/11/2026-11-28.md) — Silksong : l'extension gratuite Sea of Sorrow sort le 11 décembre · Marvelous cherche 65 départs volontaires · Ubisoft dément imposer l'IA générative et défend le « quadruple A » de Skull and Bones

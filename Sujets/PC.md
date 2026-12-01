@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-01** — Arc Raiders : le JcE revient le 8 décembre avec Ceasefire — 86 % des joueurs sondés voulaient garder le JcE. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Dawn of War 4 salué par PC Gamer — Meilleur RTS depuis StarCraft 2 selon PC Gamer, sortie le 3 décembre. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Probably Stolen, succès surprise sur Steam — Le simulateur de boutique cyberpunk a dépassé 186 000 joueurs simultanés. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-30** — Subnautica 2 : première grosse mise à jour la semaine prochaine — Une combinaison mécanique et une nouvelle région au programme début décembre. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-30** — You Are Empty retiré temporairement de Steam sur fond de querelle de droits — Un ancien directeur artistique conteste les droits de ZOOM Platform Media par une demande DMCA. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-30** — Red Dead Redemption 2 bat son record sur Steam — 105 000 joueurs simultanés grâce à GTA 6 et à une remise de 75 %. ([revue du jour](../2026/11/2026-11-30.md))

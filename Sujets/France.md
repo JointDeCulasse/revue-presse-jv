@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-01** — Quantic Dream licencierait des développeurs de Star Wars Eclipse — Le studio parisien restructure après l'arrêt de Spellcaster Chronicles. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Présidentielle 2027 : le SNJV et le SELL interpellent les candidats — Crédit d'impôt à 40 %, soutien à l'IA et opposition au Digital Fairness Act. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Ubisoft cache un trésor de 500 000 dollars pour Assassin's Creed Black Flag Resynced — Une chasse au trésor dans les Caraïbes, menée à distance. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-30** — Bethesda : « personne n'est forcé », Obsidian passe d'Avowed à Fallout — Le portrait du Washington Post laisse l'avenir d'Arkane Lyon en suspens, avant la fin de la consultation le 13 décembre. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-29** — Rayman : des remakes de Rayman 2 et 3 possibles, mais rien de prévu — Loïc Gounon attend l'accueil de Rayman Legends Retold avant d'aller plus loin. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Suite : Ubisoft dément imposer l'IA générative à ses équipes — Pas d'obligation à l'échelle du groupe selon l'éditeur, qui dit seulement encourager l'exploration. ([revue du jour](../2026/11/2026-11-28.md))

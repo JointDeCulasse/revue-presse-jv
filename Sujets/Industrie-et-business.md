@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-01** — Valve annule le Steam Next Fest de février 2027 — Débordé par l'afflux de jeux, démos et nouveaux partenaires, Valve reporte ses efforts sur l'édition de juin 2027. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — GTA 6: The Album numéro un du Billboard 200 — Première bande originale de jeu vidéo à atteindre le top 20 américain, avec environ 165 000 ventes équivalent-album. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Game Awards : les 30 nommés du vote Players' Voice — HoYoverse et Kuro Games mobilisent leurs fans pour ce prix décidé par le public. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Présidentielle 2027 : le SNJV et le SELL interpellent les candidats — Le SELL réclame un crédit d'impôt jeu vidéo à 40 % et un seuil d'éligibilité abaissé. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-30** — Bethesda : « personne n'est forcé », Obsidian passe d'Avowed à Fallout — Jill Braff défend une stratégie de qualité dans le Washington Post, l'avenir d'Arkane Lyon reste incertain. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-29** — Skate abandonne les saisons, les passes et sa monnaie virtuelle — Full Circle supprime Tix et le passe de combat, la cinquième saison sera la dernière. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — Team Ninja dit utiliser l'IA pour le contrôle qualité, pas pour le game design — Kohei Shibata réserve aux humains les choix de conception de Nioh. ([revue du jour](../2026/11/2026-11-29.md))

@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-01** — GTA 6 : une mise à jour corrige environ 120 problèmes — La version 930.087.001 traite plantages, écrans noirs et progressions bloquées sur PS5 et Xbox Series. ([revue du jour](../2026/12/2026-12-01.md))
+- **2026-12-01** — Phantom Blade Zero : 4 millions de ventes et du nouveau contenu en préparation — L'action-RPG de S-GAME sorti sur PS5 et PC aura droit à de nouveaux contenus jouables. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-29** — Iron Man : le site de Motive mis à jour, une annonce aux Game Awards ? — Une page officielle du studio relance la spéculation sur le jeu PS5 d'EA. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — GTA 6 en bref : un système moral assumé, une faille à un million de dollars — Rob Nelson reconnaît que le profil criminel pourrait déplaire. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-28** — Zero Parades: Director's Cut, captivant mais moins mordant que Disco Elysium — Le thriller d'espionnage de ZA/UM convainc sur PS5. ([revue du jour](../2026/11/2026-11-28.md))
