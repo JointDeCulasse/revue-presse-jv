@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-02** — Doja Cat nouvelle ambassadrice PS5, Sony ouvre son vote du GOTY — Nouvelle publicité après Lisa de Blackpink, vote du public sur le PlayStation Blog. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Marathon prépare une refonte « 2.0 » pour mars — Bungie rapproche son jeu de Destiny avec la mise à jour Symbiosis. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — GTA 6 : une mise à jour corrige environ 120 problèmes — La version 930.087.001 traite plantages, écrans noirs et progressions bloquées sur PS5 et Xbox Series. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Phantom Blade Zero : 4 millions de ventes et du nouveau contenu en préparation — L'action-RPG de S-GAME sorti sur PS5 et PC aura droit à de nouveaux contenus jouables. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-29** — Iron Man : le site de Motive mis à jour, une annonce aux Game Awards ? — Une page officielle du studio relance la spéculation sur le jeu PS5 d'EA. ([revue du jour](../2026/11/2026-11-29.md))

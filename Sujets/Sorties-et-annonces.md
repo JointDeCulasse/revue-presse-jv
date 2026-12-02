@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-02** — Level-5 annonce un Professeur Layton au Japon — Deuxième volet d'une nouvelle trilogie, sans date ni plateformes. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Marathon prépare une refonte « 2.0 » pour mars — La mise à jour Symbiosis du 8 décembre ajoute du JcE et une semaine gratuite. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Enshrouded dépasse 6 millions de joueurs et détaille 2027 — Version Xbox, montures, extension payante et jeu croisé au programme. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — En bref : Lufia I & II, KILLUMINATE, Where Winds Meet, OD — Lufia le 22 avril 2027, KILLUMINATE à l'automne 2027, extension Jiangnan le 25 décembre. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Arc Raiders : le JcE revient le 8 décembre avec Ceasefire — Embark en fait une condition de carte permanente après un test suivi par plus de 30 millions de parties. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Phantom Blade Zero : 4 millions de ventes et du nouveau contenu en préparation — S-GAME envisage d'en faire une série. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Fortnite Infinite succédera au chapitre 7 — Epic clôt le chapitre par un concert en jeu le 5 décembre. ([revue du jour](../2026/12/2026-12-01.md))

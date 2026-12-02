@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-02** — Caves of Qud: Diaspora, premier DLC en accès anticipé sur Steam — L'extension à 14,99 dollars sort le 9 décembre, avec plantes et animaux jouables. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Monomoon et Horses of Hoofprint Bay, coups de cœur de Kotaku — Un puzzle-plateformes façon Animal Well et une simulation équestre qui séduit Steam. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Indie Live Expo et Demon Turf sur Switch 2 — Magical Girl Taboo Village, Railborn et MoonHack datés pour 2027. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Valve annule le Steam Next Fest de février 2027 — Un coup dur pour les indés qui comptaient sur la vitrine, reportée à juin 2027. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Probably Stolen, succès surprise sur Steam — Premier jeu de Questing Goose Studio, édité par tinyBuild, il a culminé à plus de 186 000 joueurs simultanés. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Devolver Direct : Volvy's Game Factory le 3 décembre — Nouvelle vitrine de l'éditeur à 14 h. ([revue du jour](../2026/12/2026-12-01.md))

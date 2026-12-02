@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-02** — Blizzard crée une équipe dédiée à ses anciens jeux — Warcraft, StarCraft, Diablo et Heroes of the Storm confiés à une équipe « legacy » sous Holly Longdale. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Rockstar veut décliner GTA 6 en « expansion latérale » — Selon Jason Schreier, GTA 6 servira de base à des jeux plus rapides à produire. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Valve annule le Steam Next Fest de février 2027 — Débordé par l'afflux de jeux, démos et nouveaux partenaires, Valve reporte ses efforts sur l'édition de juin 2027. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — GTA 6: The Album numéro un du Billboard 200 — Première bande originale de jeu vidéo à atteindre le top 20 américain, avec environ 165 000 ventes équivalent-album. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Game Awards : les 30 nommés du vote Players' Voice — HoYoverse et Kuro Games mobilisent leurs fans pour ce prix décidé par le public. ([revue du jour](../2026/12/2026-12-01.md))

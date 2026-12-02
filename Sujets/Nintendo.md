@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-02** — Kirby and the World Beyond le 4 mars 2027, en game-key card — Joy-Con roses dédiés le même jour, version physique sans le jeu sur la cartouche. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Pokémon Champions 1.3.0 et le film Mario Galaxy en tête de Netflix — 24 nouveaux Pokémon dans le règlement M-D, le film numéro un aux États-Unis. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Demon Turf sur Switch 2 le 22 décembre — Édition Switch 2 à 60 images par seconde avant Demon Tides. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Game Awards : Ocarina of Time, Pokopia et Fire Emblem parmi les 30 nommés Players' Voice — Le prix du public se joue en trois tours. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Suite : Ratatan revient finalement sur Switch 1 — La version abandonnée plus tôt dans l'année est de nouveau en développement. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-30** — Mouse Work, le pari Switch 2 de Nitrome — Un jeu jouable uniquement avec les Joy-Con 2 en mode souris. ([revue du jour](../2026/11/2026-11-30.md))

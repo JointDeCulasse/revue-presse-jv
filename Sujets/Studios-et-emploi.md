@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-02** — Suite : Xbox proche de vendre Arkane Lyon — La vente garantirait la sortie de Marvel's Blade dans le Game Pass, sans doute en 2028. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Suite : Build A Rocket Boy réclamerait près de 200 millions de dollars à un YouTuber — Le studio de MindsEye accuse CyberBoi de sabotage. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Yager (Dune: Awakening, Spec Ops: The Line) dépose le bilan — Le studio berlinois détenu par Tencent se déclare insolvable, l'avenir d'Exoborne reste flou. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Quantic Dream licencierait des développeurs de Star Wars Eclipse — Un plan de restructuration touche l'équipe après l'arrêt de Spellcaster Chronicles. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Suite : des salariés de Rockstar expliquent leur « non » au syndicat — 75,3 % des 1 544 votants ont refusé la reconnaissance de l'IWGB. ([revue du jour](../2026/12/2026-12-01.md))

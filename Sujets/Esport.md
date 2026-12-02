@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-02** — Suite : PGL Major Singapore en phase 3, KOI revient sur CS2 — KOI recrute Iberian Soul, le CCT annonce 74 événements en 2027, Leviatán signe lukxo et erde. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Suite : PGL Major Singapore, NIP qualifié, NAVI-The MongolZ en match décisif — FalleN repousse sa retraite, Bin et Knight (BLG) feront une pause. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-30** — Suite : PGL Major Singapore, G2 et FUT en phase 3, Lynn Vision lâchée par son patron — Lynn Vision et Imperial éliminés à 0-3, le PDG de Lynn Vision arrête faute de rentabilité. ([revue du jour](../2026/11/2026-11-30.md))
 - **2026-11-29** — Suite : PGL Major Singapore, G2, Astralis, FUT et 1win à 2-0 — G2 bat NIP et Astralis domine NAVI au premier jour de la phase 2. ([revue du jour](../2026/11/2026-11-29.md))

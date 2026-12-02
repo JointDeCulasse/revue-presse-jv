@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-02** — Game Pass de décembre : Schedule I, The Precinct, Doki Doki Literature Club Plus! — Treize jeux quittent le service en deux vagues, Hela bien accueilli. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Blizzard crée une équipe dédiée à ses anciens jeux — Une réorganisation dans la lignée du recentrage de Xbox sur ses grandes franchises. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Gears of War: E-Day lance sa saison 2, les Series X se raréfient — Cole, Baird et Myrrah reviennent, tandis que la console devient difficile à trouver au Royaume-Uni. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — GTA 6 : une mise à jour corrige environ 120 problèmes — Le patch supprime aussi un bug de limitation d'images sur Xbox. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-30** — Huit retraits et fermetures de serveurs prévus en décembre — NBA 2K25 ferme le 31 décembre, cinq jeux sous licence quittent le store. ([revue du jour](../2026/11/2026-11-30.md))

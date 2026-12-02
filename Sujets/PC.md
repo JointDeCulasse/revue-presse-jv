@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-02** — Caves of Qud: Diaspora le 9 décembre — Première extension de Steam publiée en accès anticipé. ([revue du jour](../2026/12/2026-12-02.md))
+- **2026-12-02** — Enshrouded dépasse 6 millions de joueurs — Keen Games dévoile sa feuille de route 2027. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Arc Raiders : le JcE revient le 8 décembre avec Ceasefire — 86 % des joueurs sondés voulaient garder le JcE. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Dawn of War 4 salué par PC Gamer — Meilleur RTS depuis StarCraft 2 selon PC Gamer, sortie le 3 décembre. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-12-01** — Probably Stolen, succès surprise sur Steam — Le simulateur de boutique cyberpunk a dépassé 186 000 joueurs simultanés. ([revue du jour](../2026/12/2026-12-01.md))
