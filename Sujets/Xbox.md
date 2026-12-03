@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-03** — Asha Sharma promet de simplifier le développement sur Xbox, des DLC payants entrent au Game Pass — Douze changements pour les studios, extensions de Starfield et DOOM Eternal incluses. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — State of Decay 3 quitte Xbox — Accès anticipé PC le 2 mars 2027 chez Secret Mode, Game Pass console plus tard. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Game Pass de décembre : Schedule I, The Precinct, Doki Doki Literature Club Plus! — Treize jeux quittent le service en deux vagues, Hela bien accueilli. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Blizzard crée une équipe dédiée à ses anciens jeux — Une réorganisation dans la lignée du recentrage de Xbox sur ses grandes franchises. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Gears of War: E-Day lance sa saison 2, les Series X se raréfient — Cole, Baird et Myrrah reviennent, tandis que la console devient difficile à trouver au Royaume-Uni. ([revue du jour](../2026/12/2026-12-01.md))

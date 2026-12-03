@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-03** — Horses, banni de Steam, en passe de rentrer dans ses frais — Un an après, le jeu de Santa Ragione s'en sort grâce à GOG et itch.io. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — Dressmaker se met à jour le 5 décembre — Nouveaux tissus, commandes par correspondance et Nouvelle partie +. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — En bref : Guns of Eschaton, The Second Reality Room, Holstin — Sorties les 8 et 15 décembre, Holstin (Team17) en 2027. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Caves of Qud: Diaspora, premier DLC en accès anticipé sur Steam — L'extension à 14,99 dollars sort le 9 décembre, avec plantes et animaux jouables. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Monomoon et Horses of Hoofprint Bay, coups de cœur de Kotaku — Un puzzle-plateformes façon Animal Well et une simulation équestre qui séduit Steam. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Indie Live Expo et Demon Turf sur Switch 2 — Magical Girl Taboo Village, Railborn et MoonHack datés pour 2027. ([revue du jour](../2026/12/2026-12-02.md))

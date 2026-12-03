@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-03** — Marvel's Iron Man se dévoile ce 3 décembre — Première bande-annonce officielle du jeu d'EA Motive à 17 h. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — Panzer Dragoon II Zwei: Remake le 21 janvier 2027 — Versions anciennes générations abandonnées, démo sur Steam. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — Metro 2039 passe gold — Sortie confirmée le 4 février 2027 sur PC, PS5 et Xbox Series. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — En bref : JcE dans DMZ, poches sécurisées dans Marathon, animaux dans Fallout 76 — Plus des visites entre centres de données dans FFXIV. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Level-5 annonce un Professeur Layton au Japon — Deuxième volet d'une nouvelle trilogie, sans date ni plateformes. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Marathon prépare une refonte « 2.0 » pour mars — La mise à jour Symbiosis du 8 décembre ajoute du JcE et une semaine gratuite. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Enshrouded dépasse 6 millions de joueurs et détaille 2027 — Version Xbox, montures, extension payante et jeu croisé au programme. ([revue du jour](../2026/12/2026-12-02.md))

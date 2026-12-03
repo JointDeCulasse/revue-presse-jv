@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-03** — State of Decay 3 quitte Xbox, accès anticipé le 2 mars 2027 — Undead Labs, devenu indépendant et contraint à des licenciements, confie son jeu à Secret Mode. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — Suite : pourquoi les salariés de Rockstar ont dit non au syndicat — Conditions jugées bonnes, tensions internes et crainte de perdre les primes de GTA 6. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Suite : Xbox proche de vendre Arkane Lyon — La vente garantirait la sortie de Marvel's Blade dans le Game Pass, sans doute en 2028. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Suite : Build A Rocket Boy réclamerait près de 200 millions de dollars à un YouTuber — Le studio de MindsEye accuse CyberBoi de sabotage. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Yager (Dune: Awakening, Spec Ops: The Line) dépose le bilan — Le studio berlinois détenu par Tencent se déclare insolvable, l'avenir d'Exoborne reste flou. ([revue du jour](../2026/12/2026-12-01.md))

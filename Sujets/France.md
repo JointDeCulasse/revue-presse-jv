@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-03** — Rayman Legends Retold bien accueilli à sa sortie — Le remake d'Ubisoft obtient environ 86 sur OpenCritic, sous les 92 de l'original. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Suite : Xbox proche de vendre Arkane Lyon, Blade possible en 2028 — Selon The Verge, un repreneur qui ne serait pas Ubisoft permettrait de terminer Marvel's Blade. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Rayman Legends Retold rend hommage à Daft Punk — Un niveau musical sur « One More Time » pour le remaster qui sort le 3 décembre. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Quantic Dream licencierait des développeurs de Star Wars Eclipse — Le studio parisien restructure après l'arrêt de Spellcaster Chronicles. ([revue du jour](../2026/12/2026-12-01.md))

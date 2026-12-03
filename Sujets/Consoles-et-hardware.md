@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-03** — Steam Frame en SteamOS 0.5, Intel tease Nova Lake — 48 améliorations pour le casque VR de Valve, processeurs Core Ultra Series 4 avant le CES. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-01** — Les Xbox Series X se raréfient — Sans remise cette année et sur fond de pénurie de composants, la console devient difficile à trouver, surtout au Royaume-Uni. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-26** — GTA 6 vide les rayons de PS5 aux États-Unis — Ruptures avant le Black Friday, record de nouvelles PS5 connectées le 19 novembre. ([revue du jour](../2026/11/2026-11-26.md))
 - **2026-11-25** — Suite : Nvidia corrige enfin le bug d'écritures SSD avec le pilote 621.40 — Premiers retours positifs, confirmation indépendante encore attendue. ([revue du jour](../2026/11/2026-11-25.md))

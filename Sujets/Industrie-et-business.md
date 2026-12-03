@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-03** — Dan Houser s'allie à Smilegate, révélation prévue en 2027 — Le jeu comique en monde ouvert d'Absurd Ventures est en pleine production. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — Dan Clancy quitte la direction de Twitch — Le PDG partira dès qu'un successeur sera nommé. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — GameStop met aux enchères le « coffre » de Game Informer — 14 889 objets vendus en un lot sur eBay, au grand dam des anciens de la rédaction. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — GTA 6 : 11 à 16 millions de dollars de licences musicales, record physique aux États-Unis — Plus de 800 morceaux licenciés, plus grosse sortie physique depuis Tears of the Kingdom. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Blizzard crée une équipe dédiée à ses anciens jeux — Warcraft, StarCraft, Diablo et Heroes of the Storm confiés à une équipe « legacy » sous Holly Longdale. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Rockstar veut décliner GTA 6 en « expansion latérale » — Selon Jason Schreier, GTA 6 servira de base à des jeux plus rapides à produire. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — Valve annule le Steam Next Fest de février 2027 — Débordé par l'afflux de jeux, démos et nouveaux partenaires, Valve reporte ses efforts sur l'édition de juin 2027. ([revue du jour](../2026/12/2026-12-01.md))

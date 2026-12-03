@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-03** — Thief Remastered encensé, Monster Hunter Wilds sur Switch 2 impressionne avec réserves — PC Gamer salue le meilleur travail de Nightdive, le portage de Capcom jugé inégal. ([revue du jour](../2026/12/2026-12-03.md))
+- **2026-12-03** — Rayman Legends Retold bien accueilli à sa sortie — Environ 86 sur OpenCritic, 18/20 pour Jeuxvideo.com. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-01** — Dawn of War 4 salué par PC Gamer, Dragon Quest Monsters divise — PC Gamer y voit le meilleur RTS depuis StarCraft 2, The Withered World est jugé charmant mais répétitif. ([revue du jour](../2026/12/2026-12-01.md))
 - **2026-11-29** — Queen's Domain, « le plus beau metroidvania jamais créé » selon PC Gamer — Test dithyrambique du metroidvania indépendant. ([revue du jour](../2026/11/2026-11-29.md))
 - **2026-11-29** — Last Flag, shooter innovant victime de son échec commercial — PC Gamer salue ses points de contrôle, moins son tir. ([revue du jour](../2026/11/2026-11-29.md))

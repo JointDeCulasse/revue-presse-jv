@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-12-03](2026/12/2026-12-03.md) — State of Decay 3 quitte Xbox, accès anticipé le 2 mars 2027 chez Secret Mode · Dan Houser s'allie à Smilegate, révélation en 2027 · Dan Clancy quitte la direction de Twitch
 - [2026-12-02](2026/12/2026-12-02.md) — Xbox proche de vendre Arkane Lyon, Blade possible en 2028 · Kirby and the World Beyond le 4 mars 2027, en game-key card · Level-5 annonce un Professeur Layton situé au Japon
 - [2026-12-01](2026/12/2026-12-01.md) — Valve annule le Steam Next Fest de février 2027, débordé par l'afflux de jeux · Yager, co-développeur de Dune: Awakening, dépose le bilan · GTA 6: The Album numéro un du Billboard 200
 - [2026-11-30](2026/11/2026-11-30.md) — Bethesda assure que « personne n'est forcé » alors qu'Obsidian passe d'Avowed à Fallout · The Elder Scrolls 6: Sentinel en pleine production, sans date · Build A Rocket Boy poursuit un YouTuber qui craint de perdre sa maison
