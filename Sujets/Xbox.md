@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-04** — Activision rachète Methodical Games pour le prochain Halo — Le futur Halo sera développé à partir de zéro par des vétérans de la série et de Destiny. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — ARC Raiders débarque par surprise dans le Game Pass — Les petits jeux pourront aussi sortir avec moins de 1 000 points de succès. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — ZeniMax Online ferme les forums d'Elder Scrolls Online — Les joueurs sont renvoyés vers Discord et Reddit. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — Asha Sharma promet de simplifier le développement sur Xbox, des DLC payants entrent au Game Pass — Douze changements pour les studios, extensions de Starfield et DOOM Eternal incluses. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — State of Decay 3 quitte Xbox — Accès anticipé PC le 2 mars 2027 chez Secret Mode, Game Pass console plus tard. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Game Pass de décembre : Schedule I, The Precinct, Doki Doki Literature Club Plus! — Treize jeux quittent le service en deux vagues, Hela bien accueilli. ([revue du jour](../2026/12/2026-12-02.md))

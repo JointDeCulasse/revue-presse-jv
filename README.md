@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-12-04](2026/12/2026-12-04.md) — Activision rachète Methodical Games pour le prochain Halo · Marvel's Iron Man dévoilé, sortie en 2027 · Stephen Gillett nommé PDG de Twitch
 - [2026-12-03](2026/12/2026-12-03.md) — State of Decay 3 quitte Xbox, accès anticipé le 2 mars 2027 chez Secret Mode · Dan Houser s'allie à Smilegate, révélation en 2027 · Dan Clancy quitte la direction de Twitch
 - [2026-12-02](2026/12/2026-12-02.md) — Xbox proche de vendre Arkane Lyon, Blade possible en 2028 · Kirby and the World Beyond le 4 mars 2027, en game-key card · Level-5 annonce un Professeur Layton situé au Japon
 - [2026-12-01](2026/12/2026-12-01.md) — Valve annule le Steam Next Fest de février 2027, débordé par l'afflux de jeux · Yager, co-développeur de Dune: Awakening, dépose le bilan · GTA 6: The Album numéro un du Billboard 200

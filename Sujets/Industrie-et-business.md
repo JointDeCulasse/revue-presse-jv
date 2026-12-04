@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-04** — Stephen Gillett nommé PDG de Twitch — Le président du conseil de Discord, ancien de Google, succède à Dan Clancy en janvier. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — GTA 6 : Take-Two évoque une « sortie commerciale » sur PC — Le jeu domine toujours le Japon et a capté en moyenne 17,4 heures par joueur sur PS5 à son lancement. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Google présente Pillowfort — Un outil expérimental d'IA pour créer un jeu 2D ou 3D jouable en quelques minutes. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Activision rachète Methodical Games pour le prochain Halo — Rachat d'un petit studio de vétérans en pleine vague de coupes chez Xbox. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — Dan Houser s'allie à Smilegate, révélation prévue en 2027 — Le jeu comique en monde ouvert d'Absurd Ventures est en pleine production. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — Dan Clancy quitte la direction de Twitch — Le PDG partira dès qu'un successeur sera nommé. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — GameStop met aux enchères le « coffre » de Game Informer — 14 889 objets vendus en un lot sur eBay, au grand dam des anciens de la rédaction. ([revue du jour](../2026/12/2026-12-03.md))

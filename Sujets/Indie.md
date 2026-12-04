@@ -2,6 +2,11 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-04** — Devolver Direct : six nouveaux jeux signés, un Thief en roguelike — North Shore, INARI, Huedini, Snailshock, Apomo District, Basalt et Thief: Reign of Ash à l'été 2027. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Cassette Beasts 2002 le 4 mars, Erosion et Shadowstone datés — Raw Fury, Lyrical Games et Dreamhaven calent leurs sorties de début 2027. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — En bref : Mouse: P.I. for Hire, Perfect Hosts, Grave Seasons — DLC début 2027, nouveau studio norvégien et report au 9 mars. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Le studio du créateur de PUBG dépose le bilan — PlayerUnknown Productions n'a pas survécu à Prologue: Go Wayback!. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Acornia (Splashteam) et Wardens of Avalon (Dotemu) datés — Le 4 mars et le 9 février 2027. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — Horses, banni de Steam, en passe de rentrer dans ses frais — Un an après, le jeu de Santa Ragione s'en sort grâce à GOG et itch.io. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — Dressmaker se met à jour le 5 décembre — Nouveaux tissus, commandes par correspondance et Nouvelle partie +. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — En bref : Guns of Eschaton, The Second Reality Room, Holstin — Sorties les 8 et 15 décembre, Holstin (Team17) en 2027. ([revue du jour](../2026/12/2026-12-03.md))

@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-04** — Activision rachète Methodical Games pour le prochain Halo — Un studio de moins de 20 vétérans, fondé en 2022 et sans jeu sorti, devient l'équipe dédiée à Halo. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Les testeurs QA de Call of Duty obtiennent leur convention collective — Le syndicat AQUA-CWA ratifie un accord de trois ans sur salaires et conditions de travail. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Le studio du créateur de PUBG dépose le bilan — PlayerUnknown Productions jette l'éponge après l'échec de Prologue: Go Wayback!. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Suite : MindsEye retire son DLC de chasse aux « saboteurs » — Build A Rocket Boy supprime « Blacklisted » sans annonce en pleine procédure judiciaire. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — State of Decay 3 quitte Xbox, accès anticipé le 2 mars 2027 — Undead Labs, devenu indépendant et contraint à des licenciements, confie son jeu à Secret Mode. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — Suite : pourquoi les salariés de Rockstar ont dit non au syndicat — Conditions jugées bonnes, tensions internes et crainte de perdre les primes de GTA 6. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Suite : Xbox proche de vendre Arkane Lyon — La vente garantirait la sortie de Marvel's Blade dans le Game Pass, sans doute en 2028. ([revue du jour](../2026/12/2026-12-02.md))

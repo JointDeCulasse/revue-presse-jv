@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-04** — PS5 : précommandes de consoles reconditionnées — Faute de stock, Sony prend des précommandes aux États-Unis et durcit la sécurité de ses firmwares. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — PlayStation Partner Awards : Resident Evil Requiem primé — Grand Award pour Capcom, dont le DLC scénarisé avance bien. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-02** — Doja Cat nouvelle ambassadrice PS5, Sony ouvre son vote du GOTY — Nouvelle publicité après Lisa de Blackpink, vote du public sur le PlayStation Blog. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Marathon prépare une refonte « 2.0 » pour mars — Bungie rapproche son jeu de Destiny avec la mise à jour Symbiosis. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-01** — GTA 6 : une mise à jour corrige environ 120 problèmes — La version 930.087.001 traite plantages, écrans noirs et progressions bloquées sur PS5 et Xbox Series. ([revue du jour](../2026/12/2026-12-01.md))

@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-04** — Mario Kart World 1.9.1, Metroid Ravenous en rupture, livres du film Zelda — Correctifs, édition spéciale épuisée et produits dérivés du film d'avril. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — Pokémon Pokopia : DLC Déclic déco et mise à jour gratuite le 9 décembre — Nouvelle forme Galcremie, événement de Noël et extension JCC Pocket le 16. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — Suite : Nintendo s'explique sur la game-key card de Kirby — Environ 10 Go à télécharger, colère des amateurs de physique. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Kirby and the World Beyond le 4 mars 2027, en game-key card — Joy-Con roses dédiés le même jour, version physique sans le jeu sur la cartouche. ([revue du jour](../2026/12/2026-12-02.md))

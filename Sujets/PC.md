@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-04** — Divinity en tête du PC Gaming Show: Most Wanted — Le RPG de Larian est le jeu PC le plus attendu de l'émission. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — GTA 6 : Take-Two évoque une « sortie commerciale » sur PC — Mentionnée en marge de demandes de retrait visant des portages pirates. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — Fortnite : l'anti-triche fonctionne sous Linux, Epic renvoie la balle à Valve — Steam Deck et Steam Machine toujours exclus, les jeux « slop » IA en hausse de 500 % sur Steam. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-02** — Caves of Qud: Diaspora le 9 décembre — Première extension de Steam publiée en accès anticipé. ([revue du jour](../2026/12/2026-12-02.md))
 - **2026-12-02** — Enshrouded dépasse 6 millions de joueurs — Keen Games dévoile sa feuille de route 2027. ([revue du jour](../2026/12/2026-12-02.md))

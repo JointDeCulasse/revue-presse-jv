@@ -2,6 +2,11 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-04** — Marvel's Iron Man se dévoile, sortie en 2027 — Aventure solo d'EA Motive à Chicago, présentation de gameplay le 20 janvier. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Divinity en tête du PC Gaming Show: Most Wanted — Larian promet plus de dialogues que Baldur's Gate 3 et des choix plus nuancés, sans date. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — PC Gaming Show : Alien Trilogy remasterisé, Talos Principle III daté — Nightdive ressuscite le FPS de 1996, Croteam vise le 11 mars 2027. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — Game Awards : The Witcher 4 annoncé, FromSoftware pressenti — CD Projekt donnera des nouvelles le 10 décembre, une rumeur évoque FromSoftware. ([revue du jour](../2026/12/2026-12-04.md))
+- **2026-12-04** — En bref : Dispatch saison 2, Petit Planet, Palworld 1.1, Broken Sword — Annonces et dates en série. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — Marvel's Iron Man se dévoile ce 3 décembre — Première bande-annonce officielle du jeu d'EA Motive à 17 h. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — Panzer Dragoon II Zwei: Remake le 21 janvier 2027 — Versions anciennes générations abandonnées, démo sur Steam. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — Metro 2039 passe gold — Sortie confirmée le 4 février 2027 sur PC, PS5 et Xbox Series. ([revue du jour](../2026/12/2026-12-03.md))

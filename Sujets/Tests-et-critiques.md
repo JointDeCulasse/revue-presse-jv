@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-04** — Professeur Layton et le Nouveau Monde à vapeur : 32/40 chez Famitsu — Bon premier verdict ; Xenoblade 3 sur Switch 2 convainc, sauf son mode Heroes' Vault. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — Thief Remastered encensé, Monster Hunter Wilds sur Switch 2 impressionne avec réserves — PC Gamer salue le meilleur travail de Nightdive, le portage de Capcom jugé inégal. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-03** — Rayman Legends Retold bien accueilli à sa sortie — Environ 86 sur OpenCritic, 18/20 pour Jeuxvideo.com. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-01** — Dawn of War 4 salué par PC Gamer, Dragon Quest Monsters divise — PC Gamer y voit le meilleur RTS depuis StarCraft 2, The Withered World est jugé charmant mais répétitif. ([revue du jour](../2026/12/2026-12-01.md))
