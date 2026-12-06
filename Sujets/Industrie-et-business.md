@@ -2,6 +2,11 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-06** — Fortnite bat son record de joueurs simultanés — Plus de 19 millions de joueurs pour la fin du chapitre 7 et le concert de Drake, avant la saison « Infinite ». ([revue du jour](../2026/12/2026-12-06.md))
+- **2026-12-06** — Suite : eBay retire l'enchère du « coffre » de Game Informer — La plateforme invoque une violation de ses règles, GameStop ayant refusé un circuit de vente spécifique. ([revue du jour](../2026/12/2026-12-06.md))
+- **2026-12-06** — IA générative : Paradox reconnaît un dérapage sur Crusader Kings III — Des événements de Silk and Silver écrits avec l'IA et non relus seront réécrits. ([revue du jour](../2026/12/2026-12-06.md))
+- **2026-12-06** — Power Rangers: Battle for the Grid retiré des boutiques — Serveurs fermés le 31 décembre, au milieu d'une vague de retraits et fermetures ce mois-ci. ([revue du jour](../2026/12/2026-12-06.md))
+
 - **2026-12-04** — Stephen Gillett nommé PDG de Twitch — Le président du conseil de Discord, ancien de Google, succède à Dan Clancy en janvier. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — GTA 6 : Take-Two évoque une « sortie commerciale » sur PC — Le jeu domine toujours le Japon et a capté en moyenne 17,4 heures par joueur sur PS5 à son lancement. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — Google présente Pillowfort — Un outil expérimental d'IA pour créer un jeu 2D ou 3D jouable en quelques minutes. ([revue du jour](../2026/12/2026-12-04.md))

@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-06** — Gran Turismo 7 ajoute un mode Famille, Silver Palace le 14 décembre — Mise à jour gratuite le 10 décembre, RPG free-to-play en 1.0 et 25 ans de Jak & Daxter. ([revue du jour](../2026/12/2026-12-06.md))
+
 - **2026-12-04** — PS5 : précommandes de consoles reconditionnées — Faute de stock, Sony prend des précommandes aux États-Unis et durcit la sécurité de ses firmwares. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — PlayStation Partner Awards : Resident Evil Requiem primé — Grand Award pour Capcom, dont le DLC scénarisé avance bien. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-02** — Doja Cat nouvelle ambassadrice PS5, Sony ouvre son vote du GOTY — Nouvelle publicité après Lisa de Blackpink, vote du public sur le PlayStation Blog. ([revue du jour](../2026/12/2026-12-02.md))

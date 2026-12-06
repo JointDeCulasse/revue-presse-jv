@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-06** — Suite : Jensen Huang a répondu « je ne sais pas » 260 fois — Décompte des réponses évasives du PDG de Nvidia lors d'un témoignage à huis clos. ([revue du jour](../2026/12/2026-12-06.md))
+
 - **2026-12-04** — PS5 : précommandes de consoles reconditionnées — Signe de la pénurie de stock, livraisons à partir du 18 décembre aux États-Unis. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — Steam Frame en SteamOS 0.5, Intel tease Nova Lake — 48 améliorations pour le casque VR de Valve, processeurs Core Ultra Series 4 avant le CES. ([revue du jour](../2026/12/2026-12-03.md))
 - **2026-12-01** — Les Xbox Series X se raréfient — Sans remise cette année et sur fond de pénurie de composants, la console devient difficile à trouver, surtout au Royaume-Uni. ([revue du jour](../2026/12/2026-12-01.md))

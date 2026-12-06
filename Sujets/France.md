@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-06** — Rayman Origins: Enhanced Edition reste liée à Legends Retold — Ubisoft ne prévoit pas de la vendre séparément pour l'instant. ([revue du jour](../2026/12/2026-12-06.md))
+
 - **2026-12-04** — GTA VI entre à la Bibliothèque nationale de France — Rockstar et la BnF élargissent leur partenariat de conservation au-delà du dépôt légal. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — Acornia (Splashteam) et Wardens of Avalon (Dotemu) datés — Le studio de Tinykin vise le 4 mars 2027, Dotemu le 9 février. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-03** — Rayman Legends Retold bien accueilli à sa sortie — Le remake d'Ubisoft obtient environ 86 sur OpenCritic, sous les 92 de l'original. ([revue du jour](../2026/12/2026-12-03.md))

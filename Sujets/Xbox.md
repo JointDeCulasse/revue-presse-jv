@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-06** — Game Pass : sept jeux attendus cette semaine, BioShock aperçu — Arrivées du 7 au 11 décembre, trois BioShock brièvement listés pour le 10. ([revue du jour](../2026/12/2026-12-06.md))
+
 - **2026-12-04** — Activision rachète Methodical Games pour le prochain Halo — Le futur Halo sera développé à partir de zéro par des vétérans de la série et de Destiny. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — ARC Raiders débarque par surprise dans le Game Pass — Les petits jeux pourront aussi sortir avec moins de 1 000 points de succès. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — ZeniMax Online ferme les forums d'Elder Scrolls Online — Les joueurs sont renvoyés vers Discord et Reddit. ([revue du jour](../2026/12/2026-12-04.md))

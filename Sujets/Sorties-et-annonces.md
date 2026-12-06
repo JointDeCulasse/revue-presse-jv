@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-06** — Game Awards : Resident Evil Veronica confirmé, Judas pressenti, Iron Man écarté — Capcom présentera Veronica le 10 décembre ; la bande-annonce d'Iron Man y était prévue avant sa fuite. ([revue du jour](../2026/12/2026-12-06.md))
+- **2026-12-06** — En bref : Kitaria Fables 2, Subnautica 2, Dreamlight Valley — Kitaria Fables 2 le 22 avril 2027, mise à jour Tar Trek saluée, Noël le 9 décembre. ([revue du jour](../2026/12/2026-12-06.md))
+
 - **2026-12-04** — Marvel's Iron Man se dévoile, sortie en 2027 — Aventure solo d'EA Motive à Chicago, présentation de gameplay le 20 janvier. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — Divinity en tête du PC Gaming Show: Most Wanted — Larian promet plus de dialogues que Baldur's Gate 3 et des choix plus nuancés, sans date. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — PC Gaming Show : Alien Trilogy remasterisé, Talos Principle III daté — Nightdive ressuscite le FPS de 1996, Croteam vise le 11 mars 2027. ([revue du jour](../2026/12/2026-12-04.md))

@@ -2,6 +2,11 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-06** — Godot : le portage sur consoles devient gratuit — Un frein de moins pour les petits studios qui utilisent le moteur open source. ([revue du jour](../2026/12/2026-12-06.md))
+- **2026-12-06** — Suite : sans Steam Next Fest en février, les alternatives s'organisent — Festival itch.io, Demo Days de Six One Indie et Demo Derby le 22 février. ([revue du jour](../2026/12/2026-12-06.md))
+- **2026-12-06** — Vague cosy : Wholesome Snack, Merky Bay, Mononoke Inn, The Regreening — Les jeux de construction relaxants façon Tiny Glade se multiplient. ([revue du jour](../2026/12/2026-12-06.md))
+- **2026-12-06** — Suite : le DLC de Mouse: P.I. for Hire daté de février — « The Invincible Trio » arrive en février 2027. ([revue du jour](../2026/12/2026-12-06.md))
+
 - **2026-12-04** — Devolver Direct : six nouveaux jeux signés, un Thief en roguelike — North Shore, INARI, Huedini, Snailshock, Apomo District, Basalt et Thief: Reign of Ash à l'été 2027. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — Cassette Beasts 2002 le 4 mars, Erosion et Shadowstone datés — Raw Fury, Lyrical Games et Dreamhaven calent leurs sorties de début 2027. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — En bref : Mouse: P.I. for Hire, Perfect Hosts, Grave Seasons — DLC début 2027, nouveau studio norvégien et report au 9 mars. ([revue du jour](../2026/12/2026-12-04.md))
