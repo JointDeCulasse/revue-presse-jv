@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-07** — Suite : plus de 15 jeux retirés du PS Store en décembre — Retraits de la vente et fermetures de serveurs en série sur PS5 ce mois-ci. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Gran Turismo 7 ajoute un mode Famille, Silver Palace le 14 décembre — Mise à jour gratuite le 10 décembre, RPG free-to-play en 1.0 et 25 ans de Jak & Daxter. ([revue du jour](../2026/12/2026-12-06.md))
 
 - **2026-12-04** — PS5 : précommandes de consoles reconditionnées — Faute de stock, Sony prend des précommandes aux États-Unis et durcit la sécurité de ses firmwares. ([revue du jour](../2026/12/2026-12-04.md))

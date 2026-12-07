@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-07** — Fire Emblem: Fortune's Weave : la vague 2 du pass le 16 décembre — « Godly Aid » arrive sur Switch 2 avec la mise à jour gratuite 1.2.0. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Dragon Quest Monsters: The Withered World déçoit un peu — Monde vide et combats basiques reprochés à l'épisode Switch 2, démo disponible sur l'eShop. ([revue du jour](../2026/12/2026-12-06.md))
 
 - **2026-12-04** — Mario Kart World 1.9.1, Metroid Ravenous en rupture, livres du film Zelda — Correctifs, édition spéciale épuisée et produits dérivés du film d'avril. ([revue du jour](../2026/12/2026-12-04.md))

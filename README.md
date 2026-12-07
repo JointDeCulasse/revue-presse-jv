@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-12-07](2026/12/2026-12-07.md) — Steam signe son premier mois de novembre en baisse, GTA 6 pointé du doigt · Overwatch lance sa saison 6 avec Hudson le 8 décembre · Arkham Horror: The Card Game adapté en numérique pour 2027
 - [2026-12-06](2026/12/2026-12-06.md) — Fortnite dépasse les 19 millions de joueurs pour son live de fin de chapitre · La Godot Foundation rend le portage console gratuit · Resident Evil Veronica confirmé aux Game Awards
 - [2026-12-04](2026/12/2026-12-04.md) — Activision rachète Methodical Games pour le prochain Halo · Marvel's Iron Man dévoilé, sortie en 2027 · Stephen Gillett nommé PDG de Twitch
 - [2026-12-03](2026/12/2026-12-03.md) — State of Decay 3 quitte Xbox, accès anticipé le 2 mars 2027 chez Secret Mode · Dan Houser s'allie à Smilegate, révélation en 2027 · Dan Clancy quitte la direction de Twitch

@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-07** — Steam : premier mois de novembre en baisse, GTA 6 pointé du doigt — Première baisse sur un an depuis 2021 selon Alinea ; 83 % des nouveautés sous les 10 joueurs simultanés. ([revue du jour](../2026/12/2026-12-07.md))
+- **2026-12-07** — Thief Remastered a profité du travail de Nightdive sur System Shock 2 — Même équipe rodée au Dark Engine, scripts de missions reconstitués par rétro-ingénierie. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Godot : le portage sur consoles devient gratuit — W4 Games cède sa technologie à la Godot Foundation, transition à partir de 2027. ([revue du jour](../2026/12/2026-12-06.md))
 - **2026-12-06** — IA générative : Paradox reconnaît un dérapage sur Crusader Kings III — Le créateur de Tabletop Simulator assure de son côté que sa 2.0 n'utilise aucun asset IA. ([revue du jour](../2026/12/2026-12-06.md))
 

@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-07** — Suite : PGL Major, l'Europe gagne une invitation pour Buenos Aires — La qualification de NIP offre une place supplémentaire en phase 3 du prochain Major. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Suite : PGL Major Singapore, le tableau final est connu — Spirit élimine MOUZ, NIP passe après trois prolongations ; quarts les 10 et 11 décembre. ([revue du jour](../2026/12/2026-12-06.md))
 
 - **2026-12-04** — Suite : PGL Major Singapore, G2 et MOUZ en bonne voie — G2 à une victoire des playoffs, et fin de son équipe académique Ares. ([revue du jour](../2026/12/2026-12-04.md))

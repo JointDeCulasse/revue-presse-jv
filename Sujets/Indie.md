@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-07** — Stardew Valley 1.7 : la voie JojaMart pourrait s'étoffer — Un teaser d'Eric Barone laisse penser que deux parcours seront prolongés l'an prochain. ([revue du jour](../2026/12/2026-12-07.md))
+- **2026-12-07** — Woodo, le puzzle reposant de Daedalic — Des dioramas en bois à assembler, salués pour leur simplicité apaisante. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Godot : le portage sur consoles devient gratuit — Un frein de moins pour les petits studios qui utilisent le moteur open source. ([revue du jour](../2026/12/2026-12-06.md))
 - **2026-12-06** — Suite : sans Steam Next Fest en février, les alternatives s'organisent — Festival itch.io, Demo Days de Six One Indie et Demo Derby le 22 février. ([revue du jour](../2026/12/2026-12-06.md))
 - **2026-12-06** — Vague cosy : Wholesome Snack, Merky Bay, Mononoke Inn, The Regreening — Les jeux de construction relaxants façon Tiny Glade se multiplient. ([revue du jour](../2026/12/2026-12-06.md))

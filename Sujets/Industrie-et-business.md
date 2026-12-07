@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-07** — Steam : premier mois de novembre en baisse, GTA 6 pointé du doigt — Environ 1,59 milliard de dollars (-2,7 %) selon Alinea, mais l'année reste partie pour un record. ([revue du jour](../2026/12/2026-12-07.md))
+- **2026-12-07** — GTA 6 : 15 000 répliques pour un seul personnage, des publicitaires frustrés — Stephen Root détaille son travail sur Brian, des spécialistes du marketing regrettent l'absence de vraies marques. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Fortnite bat son record de joueurs simultanés — Plus de 19 millions de joueurs pour la fin du chapitre 7 et le concert de Drake, avant la saison « Infinite ». ([revue du jour](../2026/12/2026-12-06.md))
 - **2026-12-06** — Suite : eBay retire l'enchère du « coffre » de Game Informer — La plateforme invoque une violation de ses règles, GameStop ayant refusé un circuit de vente spécifique. ([revue du jour](../2026/12/2026-12-06.md))
 - **2026-12-06** — IA générative : Paradox reconnaît un dérapage sur Crusader Kings III — Des événements de Silk and Silver écrits avec l'IA et non relus seront réécrits. ([revue du jour](../2026/12/2026-12-06.md))

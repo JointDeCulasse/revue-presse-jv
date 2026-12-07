@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-07** — No Man's Sky prépare le FSR 4 sur Xbox Series — L'upscaling d'AMD annoncé en octobre pour les Xbox Series trouve un premier jeu volontaire. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Suite : Jensen Huang a répondu « je ne sais pas » 260 fois — Décompte des réponses évasives du PDG de Nvidia lors d'un témoignage à huis clos. ([revue du jour](../2026/12/2026-12-06.md))
 
 - **2026-12-04** — PS5 : précommandes de consoles reconditionnées — Signe de la pénurie de stock, livraisons à partir du 18 décembre aux États-Unis. ([revue du jour](../2026/12/2026-12-04.md))

@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-07** — Overwatch : la saison 6 et Hudson arrivent mardi — Le 55e héros, détective omniaque passé de soigneur à Dégâts, débarque le 8 décembre. ([revue du jour](../2026/12/2026-12-07.md))
+- **2026-12-07** — Arkham Horror: The Card Game passe au numérique en 2027 — Adaptation PC fidèle de Tree Fort Games et Fantasy Flight, de 1 à 4 joueurs. ([revue du jour](../2026/12/2026-12-07.md))
+- **2026-12-07** — Suite : Game Awards, Keighley publie sa bande-annonce et Judas reste pressenti — Clip d'ambiance centré sur la famille, le teaser « Soul » attribué par un fan à Judas. ([revue du jour](../2026/12/2026-12-07.md))
+- **2026-12-07** — En bref : Remote Control Dandy, Attack on Titan 3, Guns of Eschaton — Marque déposée par Grasshopper, accès anticipé d'AoT 3 et sortie du FPS soulslike le 8 décembre. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Game Awards : Resident Evil Veronica confirmé, Judas pressenti, Iron Man écarté — Capcom présentera Veronica le 10 décembre ; la bande-annonce d'Iron Man y était prévue avant sa fuite. ([revue du jour](../2026/12/2026-12-06.md))
 - **2026-12-06** — En bref : Kitaria Fables 2, Subnautica 2, Dreamlight Valley — Kitaria Fables 2 le 22 avril 2027, mise à jour Tar Trek saluée, Noël le 9 décembre. ([revue du jour](../2026/12/2026-12-06.md))
 
