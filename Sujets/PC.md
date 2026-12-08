@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-08** — Valve coupe sans explication le matchmaking coopératif de Portal 2 — L'option « Trouver un partenaire » disparaît, une faille d'exécution de code à distance est soupçonnée. ([revue du jour](../2026/12/2026-12-08.md))
+- **2026-12-08** — En bref : forum de War Thunder, Hell Let Loose: Vietnam 2.0 — Le forum aux fuites militaires ferme début 2027, Hell Let Loose: Vietnam ajoute Khe Sanh et la mousson. ([revue du jour](../2026/12/2026-12-08.md))
+- **2026-12-08** — Arkheron fermera 35 jours après son lancement — Le battle royale PC de Bonfire Studios s'arrête le 31 décembre, achats remboursés. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-07** — Steam : premier mois de novembre en baisse, GTA 6 pointé du doigt — Première baisse sur un an depuis 2021 selon Alinea ; 83 % des nouveautés sous les 10 joueurs simultanés. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-07** — Thief Remastered a profité du travail de Nightdive sur System Shock 2 — Même équipe rodée au Dark Engine, scripts de missions reconstitués par rétro-ingénierie. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Godot : le portage sur consoles devient gratuit — W4 Games cède sa technologie à la Godot Foundation, transition à partir de 2027. ([revue du jour](../2026/12/2026-12-06.md))

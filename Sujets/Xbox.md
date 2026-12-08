@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-08** — Fable : 15 à 20 heures pour l'histoire principale — Playground annonce autant de contenu annexe pour le RPG attendu en février 2027. ([revue du jour](../2026/12/2026-12-08.md))
+- **2026-12-08** — En bref : connexion Apple et Google, Everbloom, Halo — Nouveaux modes de connexion aux comptes Xbox, Everbloom au Game Pass au printemps 2027, Marcus Lehto ouvert à Methodical Games. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-07** — Elder Scrolls VI : un fan atteint d'un cancer a joué à Sentinel — Bethesda l'a invité à essayer une version préliminaire, toujours sans date ni présentation publique. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-07** — No Man's Sky prépare le FSR 4 sur Xbox Series — Hello Games a fait tourner l'upscaling d'AMD, encore peu adopté sur la console. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Game Pass : sept jeux attendus cette semaine, BioShock aperçu — Arrivées du 7 au 11 décembre, trois BioShock brièvement listés pour le 10. ([revue du jour](../2026/12/2026-12-06.md))

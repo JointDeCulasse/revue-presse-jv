@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-08** — Guns of Eschaton, Coral Island sur Switch 2, Mouse Work — PC Gamer salue le FPS soulslike, Nintendo Life recommande la simulation agricole et le jeu de groupe en mode souris. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-06** — Dragon Quest Monsters: The Withered World déçoit un peu, Petit Planet convainc — Notes de 6 à 9/10 pour Square Enix ; le jeu de vie HoYoverse jugé solide. ([revue du jour](../2026/12/2026-12-06.md))
 
 - **2026-12-04** — Professeur Layton et le Nouveau Monde à vapeur : 32/40 chez Famitsu — Bon premier verdict ; Xenoblade 3 sur Switch 2 convainc, sauf son mode Heroes' Vault. ([revue du jour](../2026/12/2026-12-04.md))

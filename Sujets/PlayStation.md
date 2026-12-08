@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-08** — Le PlayStation Portal s'ouvre au cloud pour les comptes enfants — Mise à jour système avec streaming cloud pour les enfants et menu rapide redessiné, PS Plus de décembre annoncé le 9. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-07** — Suite : plus de 15 jeux retirés du PS Store en décembre — Retraits de la vente et fermetures de serveurs en série sur PS5 ce mois-ci. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Gran Turismo 7 ajoute un mode Famille, Silver Palace le 14 décembre — Mise à jour gratuite le 10 décembre, RPG free-to-play en 1.0 et 25 ans de Jak & Daxter. ([revue du jour](../2026/12/2026-12-06.md))
 

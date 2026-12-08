@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-08** — Rayman Legends Retold cache un discours contre l'IA générative — Un code de triche du remake d'Ubisoft Montpellier fait lire un texte critiquant l'IA et le traitement des développeurs. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-06** — Rayman Origins: Enhanced Edition reste liée à Legends Retold — Ubisoft ne prévoit pas de la vendre séparément pour l'instant. ([revue du jour](../2026/12/2026-12-06.md))
 
 - **2026-12-04** — GTA VI entre à la Bibliothèque nationale de France — Rockstar et la BnF élargissent leur partenariat de conservation au-delà du dépôt légal. ([revue du jour](../2026/12/2026-12-04.md))

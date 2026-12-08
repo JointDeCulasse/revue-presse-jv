@@ -2,6 +2,11 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-08** — BlizzCon ne reviendra qu'en novembre 2028 — Pas d'édition en 2027, retour à Anaheim les 18 et 19 novembre 2028, une vitrine Blizzard début 2027 en attendant. ([revue du jour](../2026/12/2026-12-08.md))
+- **2026-12-08** — IA générative : la mention d'Iron Man disparaît puis revient sur Steam — La page d'EA indique toujours seulement que l'IA « a pu être utilisée ». ([revue du jour](../2026/12/2026-12-08.md))
+- **2026-12-08** — Suite : le « coffre » de Game Informer de retour sur eBay — Remise en vente par GameStop après le refus de passer par Goldin, l'enchère retrouve les 100 millions de dollars jusqu'au 17 décembre. ([revue du jour](../2026/12/2026-12-08.md))
+- **2026-12-08** — Ventes : Onimusha passe les 2 millions, GTA 6 domine le PS Store — Capcom franchit un cap en trois mois, GTA 6 en tête des téléchargements de novembre et des ventes britanniques. ([revue du jour](../2026/12/2026-12-08.md))
+- **2026-12-08** — Rayman Legends Retold cache un discours contre l'IA générative — Un message secret anti-IA glissé dans le remake d'Ubisoft. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-07** — Steam : premier mois de novembre en baisse, GTA 6 pointé du doigt — Environ 1,59 milliard de dollars (-2,7 %) selon Alinea, mais l'année reste partie pour un record. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-07** — GTA 6 : 15 000 répliques pour un seul personnage, des publicitaires frustrés — Stephen Root détaille son travail sur Brian, des spécialistes du marketing regrettent l'absence de vraies marques. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Fortnite bat son record de joueurs simultanés — Plus de 19 millions de joueurs pour la fin du chapitre 7 et le concert de Drake, avant la saison « Infinite ». ([revue du jour](../2026/12/2026-12-06.md))

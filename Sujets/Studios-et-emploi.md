@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-08** — Arkheron fermera 35 jours après son lancement, Bonfire Studios disparaît — Le battle royale de Rob Pardo, financé à hauteur de 80 millions de dollars, s'arrête le 31 décembre avec son studio d'une centaine de personnes. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-04** — Activision rachète Methodical Games pour le prochain Halo — Un studio de moins de 20 vétérans, fondé en 2022 et sans jeu sorti, devient l'équipe dédiée à Halo. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — Les testeurs QA de Call of Duty obtiennent leur convention collective — Le syndicat AQUA-CWA ratifie un accord de trois ans sur salaires et conditions de travail. ([revue du jour](../2026/12/2026-12-04.md))
 - **2026-12-04** — Le studio du créateur de PUBG dépose le bilan — PlayerUnknown Productions jette l'éponge après l'échec de Prologue: Go Wayback!. ([revue du jour](../2026/12/2026-12-04.md))

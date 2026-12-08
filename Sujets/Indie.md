@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-08** — Duskfade offre son DLC « Coliseum » — Weird Beluga et Fireshine ajoutent gratuitement des boss sur PC, consoles à suivre. ([revue du jour](../2026/12/2026-12-08.md))
+- **2026-12-08** — Wild n Chill, la suite de Cast n Chill, et Nitro Kid sur consoles — Un jeu de survie coopératif en août 2027, et le deckbuilder de tinyBuild sur consoles le 19 janvier. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-07** — Stardew Valley 1.7 : la voie JojaMart pourrait s'étoffer — Un teaser d'Eric Barone laisse penser que deux parcours seront prolongés l'an prochain. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-07** — Woodo, le puzzle reposant de Daedalic — Des dioramas en bois à assembler, salués pour leur simplicité apaisante. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Godot : le portage sur consoles devient gratuit — Un frein de moins pour les petits studios qui utilisent le moteur open source. ([revue du jour](../2026/12/2026-12-06.md))
