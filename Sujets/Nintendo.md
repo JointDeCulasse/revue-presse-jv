@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-09** — NDSR, l'upscaler maison de la Switch 2, documenté — Mise à l'échelle neuronale purement spatiale, plus proche du FSR 1 que du DLSS. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — En bref : Zelda TOTK 1.5.0, Pokopia 3.0.0, Minecraft, Nickelodeon — Mises à jour en série et une simulation de vie Nickelodeon au printemps 2027. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Inazuma Eleven: Victory Road a enfin sa démo, Metroid Ravenous en précommande — Démo gratuite le 14 décembre, bonus de précommande dévoilés pour Metroid Ravenous sur Switch 2. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-07** — Fire Emblem: Fortune's Weave : la vague 2 du pass le 16 décembre — « Godly Aid » arrive sur Switch 2 avec la mise à jour gratuite 1.2.0. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Dragon Quest Monsters: The Withered World déçoit un peu — Monde vide et combats basiques reprochés à l'épisode Switch 2, démo disponible sur l'eShop. ([revue du jour](../2026/12/2026-12-06.md))

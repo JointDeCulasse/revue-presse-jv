@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-09** — WoW Midnight : Blizzard va restaurer l'interface de tous les joueurs — Un bug du mode Talebound a effacé macros et raccourcis, retour à l'état du 1er décembre. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — En bref : Path of Exile 2, Cyberpunk 2077 2.51 — 36 000 mots de notes pour PoE 2 1.0, 70 mods consoles et un nerf pour Cyberpunk. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Valve coupe sans explication le matchmaking coopératif de Portal 2 — L'option « Trouver un partenaire » disparaît, une faille d'exécution de code à distance est soupçonnée. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-08** — En bref : forum de War Thunder, Hell Let Loose: Vietnam 2.0 — Le forum aux fuites militaires ferme début 2027, Hell Let Loose: Vietnam ajoute Khe Sanh et la mousson. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-08** — Arkheron fermera 35 jours après son lancement — Le battle royale PC de Bonfire Studios s'arrête le 31 décembre, achats remboursés. ([revue du jour](../2026/12/2026-12-08.md))

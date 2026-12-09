@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-09** — Rain World : polémique sur l'IA dans les produits dérivés — Démentis de l'éditeur, du vendeur et de l'artiste, mais la réponse de Videocult relance la controverse. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — Annonces : Llamalandia chez Raw Fury, Storyteller sur consoles, Rockbeasts — Raw Fury, Annapurna et Critical Role préparent leurs sorties de début 2027. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — Square Enix relance Collective pour financer des studios hors du Japon — Le label d'édition de petits studios étrangers revient. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Duskfade offre son DLC « Coliseum » — Weird Beluga et Fireshine ajoutent gratuitement des boss sur PC, consoles à suivre. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-08** — Wild n Chill, la suite de Cast n Chill, et Nitro Kid sur consoles — Un jeu de survie coopératif en août 2027, et le deckbuilder de tinyBuild sur consoles le 19 janvier. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-07** — Stardew Valley 1.7 : la voie JojaMart pourrait s'étoffer — Un teaser d'Eric Barone laisse penser que deux parcours seront prolongés l'an prochain. ([revue du jour](../2026/12/2026-12-07.md))

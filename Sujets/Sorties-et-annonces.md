@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-09** — Game Awards : le remake de KOTOR attendu, des images fuitent — Le remake d'Aspyr ferait son retour jeudi selon NateTheHate. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — En bref : Warframe Tau, Guild Wars 3, Imperium Romanum II — Extension Tau le 9 décembre, bêta de Guild Wars 3 à l'automne 2027, suite de Kalypso annoncée. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Game Awards : Spyro, Persona et Stranger Than Heaven dans les rumeurs — Spyro: A Realm Beyond pressenti pour mars 2027, concert des 30 ans de Persona, annonce majeure de Stranger Than Heaven le 17 décembre. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-08** — Atlus étudie officiellement des remakes de Persona 1 et 2 — Kazuhisa Wada confirme une réflexion interne, sans engagement. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-08** — En bref : Ananta, Back 4 Blood 2, Starfinder: Afterlight — Ananta le 15 janvier, une bêta de Back 4 Blood 2 repérée sur SteamDB, Starfinder: Afterlight en accès anticipé le 21 janvier 2027. ([revue du jour](../2026/12/2026-12-08.md))

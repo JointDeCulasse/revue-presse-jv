@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-09** — BAFTA 2027 : GTA 6 en tête, l'IA n'est pas éliminatoire — 12 citations pour GTA 6, aucun jeu Nintendo pour le meilleur jeu, cérémonie le 14 avril 2027. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — Square Enix relance Collective pour financer des studios hors du Japon — Le label de 2014 revient pour éditer de petits studios étrangers. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — Nvidia attaqué en justice pour avoir réintégré Jensen Huang — Des actionnaires reprochent au conseil l'absence d'enquête avant son retour. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — En bref : South of Midnight en série, Fallout Shelter en téléréalité, Magic et Star Wars — Adaptations et partenariats transmédias, et un contrat de 125 M$ pour Kai Cenat chez Amazon. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — BlizzCon ne reviendra qu'en novembre 2028 — Pas d'édition en 2027, retour à Anaheim les 18 et 19 novembre 2028, une vitrine Blizzard début 2027 en attendant. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-08** — IA générative : la mention d'Iron Man disparaît puis revient sur Steam — La page d'EA indique toujours seulement que l'IA « a pu être utilisée ». ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-08** — Suite : le « coffre » de Game Informer de retour sur eBay — Remise en vente par GameStop après le refus de passer par Goldin, l'enchère retrouve les 100 millions de dollars jusqu'au 17 décembre. ([revue du jour](../2026/12/2026-12-08.md))

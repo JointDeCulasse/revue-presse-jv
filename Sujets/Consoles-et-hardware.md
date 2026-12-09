@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-09** — Fin des disques PlayStation : Sony fixe le calendrier — Commandes de disques pour les nouveaux jeux jusqu'au 1er décembre 2027, fin de la production en janvier 2028. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — Mémoire : Samsung aurait augmenté ses prix de 20 % — Hausse de 15 à plus de 20 % de la DRAM au quatrième trimestre, et amende pour les fausses certifications 80 Plus de Yestarry. ([revue du jour](../2026/12/2026-12-09.md))
+- **2026-12-09** — NDSR, l'upscaler maison de la Switch 2, documenté — Mise à l'échelle neuronale purement spatiale sur cœurs Tensor, utilisée par Mario Kart World ou Donkey Kong Bananza. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Intel : un nouveau défaut sur les 13e et 14e générations, TSMC accuse ses fournisseurs — Un erratum Hyper-Threading sans correctif chez Intel, et le PDG de TSMC blâme le manque d'outils pour la pénurie de puces. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-07** — No Man's Sky prépare le FSR 4 sur Xbox Series — L'upscaling d'AMD annoncé en octobre pour les Xbox Series trouve un premier jeu volontaire. ([revue du jour](../2026/12/2026-12-07.md))
 - **2026-12-06** — Suite : Jensen Huang a répondu « je ne sais pas » 260 fois — Décompte des réponses évasives du PDG de Nvidia lors d'un témoignage à huis clos. ([revue du jour](../2026/12/2026-12-06.md))
