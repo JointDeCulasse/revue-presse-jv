@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-12-10](2026/12/2026-12-10.md) — Tencent injecte environ 448 M€ dans Ubisoft · Le fonds saoudien près de fusionner EA et Savvy Games · Black Friday américain : Switch 2 à 45 %, PS5 freinée à 21 %
 - [2026-12-09](2026/12/2026-12-09.md) — Sony maintient la fin des disques PlayStation, commandes jusqu'au 1er décembre 2027 · GTA 6 en tête des BAFTA 2027 avec 12 citations · Camouflaj redevient indépendant après Meta
 - [2026-12-08](2026/12/2026-12-08.md) — Arkheron et Bonfire Studios ferment un mois après le lancement malgré 80 M$ levés · Un discours anti-IA caché dans Rayman Legends Retold · Pas de BlizzCon avant novembre 2028
 - [2026-12-07](2026/12/2026-12-07.md) — Steam signe son premier mois de novembre en baisse, GTA 6 pointé du doigt · Overwatch lance sa saison 6 avec Hudson le 8 décembre · Arkham Horror: The Card Game adapté en numérique pour 2027

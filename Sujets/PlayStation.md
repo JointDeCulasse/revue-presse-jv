@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-10** — PS Plus de décembre : Astro Bot en tête, PS Portal 128 Go au Japon — Astro Bot, Dynasty Warriors: Origins et Mass Effect au catalogue le 15 décembre. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — Fin des disques PlayStation : Sony fixe le calendrier — Commandes de disques pour les nouveaux jeux jusqu'au 1er décembre 2027, fin de la production en janvier 2028. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — En bref : Until Dawn 2, Wrap-Up 2026, Ananta exclusif six mois — Gameplay d'Until Dawn 2 le 11 décembre, Ananta exclusif PS5 sur consoles jusqu'en juillet 2027. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Le PlayStation Portal s'ouvre au cloud pour les comptes enfants — Mise à jour système avec streaming cloud pour les enfants et menu rapide redessiné, PS Plus de décembre annoncé le 9. ([revue du jour](../2026/12/2026-12-08.md))

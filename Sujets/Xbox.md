@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-10** — Xbox encadre les succès des petits jeux — Plafond de 250 points pour les jeux courts et succès silencieux pour les listes non validées. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Untitled Goose Game retiré de l'Xbox Store sans explication — Retrait discret, les acheteurs gardent l'accès. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — GTA 6 jouable en cloud sur les téléviseurs Samsung — Streaming via l'application Xbox pour les possesseurs du jeu, et 16 badges Mythic pour les Insiders. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — Cairn, de The Game Bakers, arrive sur Xbox au printemps 2027 — Le jeu d'escalade montpelliérain sortira aussi sur Switch 2 début 2027. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Fable : 15 à 20 heures pour l'histoire principale — Playground annonce autant de contenu annexe pour le RPG attendu en février 2027. ([revue du jour](../2026/12/2026-12-08.md))

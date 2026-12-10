@@ -2,6 +2,13 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-10** — Tencent remet environ 448 millions d'euros dans Ubisoft — Nouvel investissement dans Vantage Studios et Ubisoft, second volet de refinancement à venir. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Le fonds saoudien serait sur le point de fusionner EA et Savvy Games — Selon le FT, un ensemble dirigé par Andrew Wilson pourrait être annoncé d'ici quelques semaines. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Black Friday : la Switch 2 écrase une PS5 en rupture de stock — 45 % des ventes de consoles américaines pour la Switch 2, 21 % pour la PS5 selon Circana. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Valve devra affronter un jury sur la commission de Steam — L'action lancée par Wolfire en 2021 ira jusqu'au procès. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Paradox : d'autres studios défendent l'usage de Claude — Le directeur d'EU5 présente l'IA comme un moyen de préserver des emplois. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Disparition de Hal Barwood — Le créateur d'Indiana Jones and the Fate of Atlantis est mort à 86 ans. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — En bref : Street Fighter 6 à 8 millions, film Sonic 4, irem Revival — Nouveau palier pour SF6, première bande-annonce de Sonic 4 et retour de la marque irem. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — BAFTA 2027 : GTA 6 en tête, l'IA n'est pas éliminatoire — 12 citations pour GTA 6, aucun jeu Nintendo pour le meilleur jeu, cérémonie le 14 avril 2027. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — Square Enix relance Collective pour financer des studios hors du Japon — Le label de 2014 revient pour éditer de petits studios étrangers. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — Nvidia attaqué en justice pour avoir réintégré Jensen Huang — Des actionnaires reprochent au conseil l'absence d'enquête avant son retour. ([revue du jour](../2026/12/2026-12-09.md))

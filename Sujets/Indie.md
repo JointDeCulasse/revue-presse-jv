@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-10** — Day of the Devs : Twin Peaks, Machinarium 2 et 19 autres jeux — 21 jeux dont sept inédits, Twin Peaks: The Game en vedette. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Kaizen Game Works envoie un personnage dans Fortnite pour tenir — L'accord avec Epic maintient le studio ouvert, qui a refusé l'usage de l'IA sur ses éléments. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Untitled Goose Game retiré de l'Xbox Store sans explication — Un lien possible avec le boycott BDS est évoqué. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Deux jeux français aux Day of the Devs et ailleurs : MR. RECORDS et Kohana — Deux productions indépendantes françaises annoncées ou datées. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — Rain World : polémique sur l'IA dans les produits dérivés — Démentis de l'éditeur, du vendeur et de l'artiste, mais la réponse de Videocult relance la controverse. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — Annonces : Llamalandia chez Raw Fury, Storyteller sur consoles, Rockbeasts — Raw Fury, Annapurna et Critical Role préparent leurs sorties de début 2027. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — Square Enix relance Collective pour financer des studios hors du Japon — Le label d'édition de petits studios étrangers revient. ([revue du jour](../2026/12/2026-12-09.md))

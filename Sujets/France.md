@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-10** — Tencent remet environ 448 millions d'euros dans Ubisoft — Accord en trois tranches, dont 350 M€ pour Vantage Studios, sous réserve des régulateurs. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Deux jeux français aux Day of the Devs et ailleurs : MR. RECORDS et Kohana — Glee Cheese sort MR. RECORDS le 25 mars 2027, Souris-Lab annonce Kohana avec Luc Jacquet. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — Cairn, de The Game Bakers, arrive sur Xbox au printemps 2027 — Le jeu d'escalade, cité aux BAFTA, arrive aussi sur Switch 2 début 2027. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — Suite : Rayman Legends Retold, bon mais « inutile » pour Kotaku — Après le message anti-IA caché, des impressions mitigées sur l'intérêt du remake. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Rayman Legends Retold cache un discours contre l'IA générative — Un code de triche du remake d'Ubisoft Montpellier fait lire un texte critiquant l'IA et le traitement des développeurs. ([revue du jour](../2026/12/2026-12-08.md))

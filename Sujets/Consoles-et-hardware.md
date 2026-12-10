@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-10** — Black Friday : la Switch 2 écrase une PS5 en rupture de stock — Ruptures liées à GTA 6 et à la pénurie de mémoire, la PS5 tombe à 21 % des ventes américaines. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — Fin des disques PlayStation : Sony fixe le calendrier — Commandes de disques pour les nouveaux jeux jusqu'au 1er décembre 2027, fin de la production en janvier 2028. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — Mémoire : Samsung aurait augmenté ses prix de 20 % — Hausse de 15 à plus de 20 % de la DRAM au quatrième trimestre, et amende pour les fausses certifications 80 Plus de Yestarry. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — NDSR, l'upscaler maison de la Switch 2, documenté — Mise à l'échelle neuronale purement spatiale sur cœurs Tensor, utilisée par Mario Kart World ou Donkey Kong Bananza. ([revue du jour](../2026/12/2026-12-09.md))

@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-10** — GTA 6 Online pas avant l'été 2027, selon Kotaku — Le mode multijoueur, d'au moins 32 joueurs, est encore en développement. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — Game Awards : Injustice 3 et le remake de KOTOR fuitent avant la cérémonie — Images d'Injustice 3 retirées pour droits d'auteur, page Microsoft Store du remake de KOTOR par Saber. ([revue du jour](../2026/12/2026-12-10.md))
+- **2026-12-10** — En bref : Stranger Than Heaven gold, DokeV le 16 décembre, Persona 6 — Sortie du 15 janvier assurée pour RGG, gameplay de DokeV la semaine prochaine. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — Game Awards : le remake de KOTOR attendu, des images fuitent — Le remake d'Aspyr ferait son retour jeudi selon NateTheHate. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — En bref : Warframe Tau, Guild Wars 3, Imperium Romanum II — Extension Tau le 9 décembre, bêta de Guild Wars 3 à l'automne 2027, suite de Kalypso annoncée. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Game Awards : Spyro, Persona et Stranger Than Heaven dans les rumeurs — Spyro: A Realm Beyond pressenti pour mars 2027, concert des 30 ans de Persona, annonce majeure de Stranger Than Heaven le 17 décembre. ([revue du jour](../2026/12/2026-12-08.md))

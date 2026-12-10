@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-10** — Well Dweller, The Archives of Trevosa — 9/10 pour le metroidvania Well Dweller, PC Gamer séduit par un jeu de traduction. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — Stage Tour, Hela, Am I Nima — Retour salué des jeux à instruments avec Stage Tour, avis mitigés pour Hela et Am I Nima. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Guns of Eschaton, Coral Island sur Switch 2, Mouse Work — PC Gamer salue le FPS soulslike, Nintendo Life recommande la simulation agricole et le jeu de groupe en mode souris. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-06** — Dragon Quest Monsters: The Withered World déçoit un peu, Petit Planet convainc — Notes de 6 à 9/10 pour Square Enix ; le jeu de vie HoYoverse jugé solide. ([revue du jour](../2026/12/2026-12-06.md))
