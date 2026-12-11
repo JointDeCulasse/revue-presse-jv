@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-11** — Big Walk triomphe et appelle au boycott de Xbox — House House appelle à résilier le Game Pass, Microsoft dit prendre les droits humains au sérieux. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — Injustice 3, KOTOR, Spyro : les fuites confirmées — Le remake de KOTOR et Spyro arriveront dans le Game Pass dès leur sortie. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — Xbox encadre les succès des petits jeux — Plafond de 250 points pour les jeux courts et succès silencieux pour les listes non validées. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-10** — Untitled Goose Game retiré de l'Xbox Store sans explication — Retrait discret, les acheteurs gardent l'accès. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — GTA 6 jouable en cloud sur les téléviseurs Samsung — Streaming via l'application Xbox pour les possesseurs du jeu, et 16 badges Mythic pour les Insiders. ([revue du jour](../2026/12/2026-12-09.md))

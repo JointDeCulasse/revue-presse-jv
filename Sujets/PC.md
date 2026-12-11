@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-11** — En bref : Arkheron tente un dernier sauvetage, Exodus en démo, Reflex 2 — Bonfire tente de sauver son jeu, Reflex 2 arrive dans The Finals. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — Drunken Goddess Reflux, succès surprise de Steam — En tête des revenus mondiaux de Steam à sa sortie. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — Valve devra affronter un jury sur la commission de Steam — Près de six ans de procédure et plus de 700 documents avant le procès. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-10** — Paradox : d'autres studios défendent l'usage de Claude — Après Crusader Kings 3, l'équipe d'Europa Universalis 5 assume l'IA. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — WoW Midnight : Blizzard va restaurer l'interface de tous les joueurs — Un bug du mode Talebound a effacé macros et raccourcis, retour à l'état du 1er décembre. ([revue du jour](../2026/12/2026-12-09.md))

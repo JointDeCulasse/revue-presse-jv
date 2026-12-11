@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-11** — The Duskbloods le 18 mars 2027, avec une Switch 2 aux couleurs du jeu — Exclusivité FromSoftware datée, console édition limitée et amiibo. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — Velan Studios préparerait trois jeux, mise à jour 23.6.0 — ARPG, jeu de tir coopératif et jeu de course chez Velan, dernière mise à jour système de l'année. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — NDSR, l'upscaler maison de la Switch 2, documenté — Mise à l'échelle neuronale purement spatiale, plus proche du FSR 1 que du DLSS. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — En bref : Zelda TOTK 1.5.0, Pokopia 3.0.0, Minecraft, Nickelodeon — Mises à jour en série et une simulation de vie Nickelodeon au printemps 2027. ([revue du jour](../2026/12/2026-12-09.md))

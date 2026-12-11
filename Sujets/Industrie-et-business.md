@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-11** — Game Awards 2026 : GTA 6 rafle presque tout — Jeu de l'année et huit prix selon VGC, un record pour la cérémonie. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — En bref : budgets « dangereux » chez PlayStation, Jensen Huang à 1 dollar — Le CTO de PlayStation Studios mise sur l'IA face à l'envolée des coûts. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — Tencent remet environ 448 millions d'euros dans Ubisoft — Nouvel investissement dans Vantage Studios et Ubisoft, second volet de refinancement à venir. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-10** — Le fonds saoudien serait sur le point de fusionner EA et Savvy Games — Selon le FT, un ensemble dirigé par Andrew Wilson pourrait être annoncé d'ici quelques semaines. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-10** — Black Friday : la Switch 2 écrase une PS5 en rupture de stock — 45 % des ventes de consoles américaines pour la Switch 2, 21 % pour la PS5 selon Circana. ([revue du jour](../2026/12/2026-12-10.md))

@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-11** — Until Dawn 2 le 28 janvier, God of War: Laufey le 20 mai — Pas de grosse révélation Sony aux Game Awards, deux bandes-annonces. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — En bref : budgets « dangereux » chez PlayStation, Jensen Huang à 1 dollar — Luis Villegas alerte sur les budgets et voit la solution dans l'IA. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — PS Plus de décembre : Astro Bot en tête, PS Portal 128 Go au Japon — Astro Bot, Dynasty Warriors: Origins et Mass Effect au catalogue le 15 décembre. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — Fin des disques PlayStation : Sony fixe le calendrier — Commandes de disques pour les nouveaux jeux jusqu'au 1er décembre 2027, fin de la production en janvier 2028. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-09** — En bref : Until Dawn 2, Wrap-Up 2026, Ananta exclusif six mois — Gameplay d'Until Dawn 2 le 11 décembre, Ananta exclusif PS5 sur consoles jusqu'en juillet 2027. ([revue du jour](../2026/12/2026-12-09.md))

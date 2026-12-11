@@ -2,6 +2,12 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-11** — The Witcher 4 : sortie en 2028, Lady Gaga en méchante — Nouvelle bande-annonce cinématique, retour d'Iorveth et anthologie Cyberpunk sur Netflix. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — BioShock : Memento Mori et un remake complet du premier épisode — Quatrième épisode chez Cloud Chamber, remake par Certain Affinity en 2028. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — FromSoftware annonce Armored Core: Prisoner's Vigil — Suite d'Armored Core 6 en 2027 sur PS5, Xbox Series et PC. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — Capcom : Resident Evil Veronica à l'automne 2027, Dead Rising revient — Dead Rising: Wreckoning en 2028 et nouvel Ace Attorney. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — Injustice 3, KOTOR, Spyro : les fuites confirmées — Injustice 3 le 27 avril, Spyro le 2 avril, KOTOR en 2027 dans le Game Pass. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — En bref : Judas, Legolas, It Takes Another Two, Persona 6… — Le reste des annonces des Game Awards. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — GTA 6 Online pas avant l'été 2027, selon Kotaku — Le mode multijoueur, d'au moins 32 joueurs, est encore en développement. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-10** — Game Awards : Injustice 3 et le remake de KOTOR fuitent avant la cérémonie — Images d'Injustice 3 retirées pour droits d'auteur, page Microsoft Store du remake de KOTOR par Saber. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-10** — En bref : Stranger Than Heaven gold, DokeV le 16 décembre, Persona 6 — Sortie du 15 janvier assurée pour RGG, gameplay de DokeV la semaine prochaine. ([revue du jour](../2026/12/2026-12-10.md))

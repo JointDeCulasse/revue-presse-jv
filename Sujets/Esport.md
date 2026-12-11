@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-11** — Vitality meilleure équipe de l'année, NAVI et G2 en demi-finale du Major — Prix esport des Game Awards et quarts du PGL Major Singapore. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — CS2 : l'ESL Pro League quitte l'Arabie saoudite, Falcons écarte karrigan — Saison 25 à Stockholm du 5 au 15 mars 2027, Falcons reconstruit autour de NiKo. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — CS2 : Alliance met son effectif sur le banc, mithR quitte JiJieHao — Perte d'un sponsor pour Alliance, mercato agité avant les playoffs du Major. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — CS2 : le calendrier 2027-2028 se remplit, daps quitte NRG — PGL à Singapour en octobre 2027, Perfect World en novembre 2028, VRS de décembre publié. ([revue du jour](../2026/12/2026-12-08.md))

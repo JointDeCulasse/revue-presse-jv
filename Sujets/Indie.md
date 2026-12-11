@@ -2,6 +2,11 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-11** — Big Walk triomphe et appelle au boycott de Xbox — Meilleur jeu indé et Games for Impact, discours pro-BDS de House House. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — Drunken Goddess Reflux, succès surprise de Steam — Plus de 500 000 ventes au lancement et plus de 128 000 joueurs simultanés. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — Annonces indé : Besiege Together, Veera, Ovates of the Wheel, Sundown — Les révélations indépendantes des Game Awards. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — C2135, d'un studio de Versailles, ouvre les Game Awards — Le petit studio ArkRep en ouverture de la cérémonie. ([revue du jour](../2026/12/2026-12-11.md))
+- **2026-12-11** — Rundisc dévoile The Fall of Sil Myrrha — Puzzle-aventure des créateurs de Chants of Sennaar, édité par Focus. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — Day of the Devs : Twin Peaks, Machinarium 2 et 19 autres jeux — 21 jeux dont sept inédits, Twin Peaks: The Game en vedette. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-10** — Kaizen Game Works envoie un personnage dans Fortnite pour tenir — L'accord avec Epic maintient le studio ouvert, qui a refusé l'usage de l'IA sur ses éléments. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-10** — Untitled Goose Game retiré de l'Xbox Store sans explication — Un lien possible avec le boycott BDS est évoqué. ([revue du jour](../2026/12/2026-12-10.md))
