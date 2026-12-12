@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-12** — 007 First Light dépasse les 5 millions et lance un DLC gratuit — Contenu « You Only Live Once » et version Switch 2 en mars. ([revue du jour](../2026/12/2026-12-12.md))
+- **2026-12-12** — Final Fantasy VII Revelation réclamera au moins 250 Go — Plus que les quelque 215 Go de GTA 6 sur console. ([revue du jour](../2026/12/2026-12-12.md))
+- **2026-12-12** — En bref : Persona 6, KOTOR sans Game Pass, Crossfire, Dawnfire… — Héros de Persona 6 dévoilé, mention Game Pass de KOTOR retirée, Wandering Sword repoussé. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — The Witcher 4 : sortie en 2028, Lady Gaga en méchante — Nouvelle bande-annonce cinématique, retour d'Iorveth et anthologie Cyberpunk sur Netflix. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-11** — BioShock : Memento Mori et un remake complet du premier épisode — Quatrième épisode chez Cloud Chamber, remake par Certain Affinity en 2028. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-11** — FromSoftware annonce Armored Core: Prisoner's Vigil — Suite d'Armored Core 6 en 2027 sur PS5, Xbox Series et PC. ([revue du jour](../2026/12/2026-12-11.md))

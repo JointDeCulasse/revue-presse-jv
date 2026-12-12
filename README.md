@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-12-12](2026/12/2026-12-12.md) — Unreal Engine 5.9 cible le navigateur et intègre des agents IA · Sea of Sorrow ramène Silksong à 253 000 joueurs sur Steam · Vitality éliminé du Major de Singapour par 1win
 - [2026-12-11](2026/12/2026-12-11.md) — GTA 6 sacré jeu de l'année aux Game Awards avec un record de huit prix · Nouveau BioShock, The Witcher 4 en 2028 et un nouvel Armored Core · Big Walk, meilleur jeu indé, appelle au boycott de Xbox
 - [2026-12-10](2026/12/2026-12-10.md) — Tencent injecte environ 448 M€ dans Ubisoft · Le fonds saoudien près de fusionner EA et Savvy Games · Black Friday américain : Switch 2 à 45 %, PS5 freinée à 21 %
 - [2026-12-09](2026/12/2026-12-09.md) — Sony maintient la fin des disques PlayStation, commandes jusqu'au 1er décembre 2027 · GTA 6 en tête des BAFTA 2027 avec 12 citations · Camouflaj redevient indépendant après Meta

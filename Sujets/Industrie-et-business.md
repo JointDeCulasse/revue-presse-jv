@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-12** — Unreal Engine 5.9 : le web comme plateforme, l'IA dans l'éditeur — Compilation pour navigateur, agents IA via MCP et partage public du code source autorisé. ([revue du jour](../2026/12/2026-12-12.md))
+- **2026-12-12** — Suite : la Palestine s'invite aux Game Awards, Xbox sous pression — Plusieurs lauréats lancent « Free Palestine », une première pour la cérémonie. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — Game Awards 2026 : GTA 6 rafle presque tout — Jeu de l'année et huit prix selon VGC, un record pour la cérémonie. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-11** — En bref : budgets « dangereux » chez PlayStation, Jensen Huang à 1 dollar — Le CTO de PlayStation Studios mise sur l'IA face à l'envolée des coûts. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — Tencent remet environ 448 millions d'euros dans Ubisoft — Nouvel investissement dans Vantage Studios et Ubisoft, second volet de refinancement à venir. ([revue du jour](../2026/12/2026-12-10.md))

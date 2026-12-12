@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-12** — GTA 6 perd son 99 sur Metacritic, Barbie Rewind étrillé — GTA 6 reste au sommet, Nintendo Life sévère avec la compilation Barbie. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — Game Awards 2026 : GTA 6 rafle presque tout — Phantom Blade Zero, The Blood of Dawnwalker, Pokopia et Big Walk parmi les autres lauréats. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — Well Dweller, The Archives of Trevosa — 9/10 pour le metroidvania Well Dweller, PC Gamer séduit par un jeu de traduction. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — Stage Tour, Hela, Am I Nima — Retour salué des jeux à instruments avec Stage Tour, avis mitigés pour Hela et Am I Nima. ([revue du jour](../2026/12/2026-12-09.md))

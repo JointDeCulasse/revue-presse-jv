@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-12** — Amy Hood veut « affûter » Xbox, quatre jeux maison en 2027 — La DAF de Microsoft promet une croissance à long terme, Fable en février. ([revue du jour](../2026/12/2026-12-12.md))
+- **2026-12-12** — Suite : la Palestine s'invite aux Game Awards, Xbox sous pression — Plusieurs lauréats lancent « Free Palestine » après l'appel au boycott de Big Walk. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — Big Walk triomphe et appelle au boycott de Xbox — House House appelle à résilier le Game Pass, Microsoft dit prendre les droits humains au sérieux. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-11** — Injustice 3, KOTOR, Spyro : les fuites confirmées — Le remake de KOTOR et Spyro arriveront dans le Game Pass dès leur sortie. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — Xbox encadre les succès des petits jeux — Plafond de 250 points pour les jeux courts et succès silencieux pour les listes non validées. ([revue du jour](../2026/12/2026-12-10.md))

@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-12** — Major de Singapour : 1win sort Vitality, FURIA élimine Spirit — Demi-finales NAVI, G2, 1win et FURIA ; IEM Brazil 2027 à Rio. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — Vitality meilleure équipe de l'année, NAVI et G2 en demi-finale du Major — Prix esport des Game Awards et quarts du PGL Major Singapore. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — CS2 : l'ESL Pro League quitte l'Arabie saoudite, Falcons écarte karrigan — Saison 25 à Stockholm du 5 au 15 mars 2027, Falcons reconstruit autour de NiKo. ([revue du jour](../2026/12/2026-12-10.md))
 - **2026-12-09** — CS2 : Alliance met son effectif sur le banc, mithR quitte JiJieHao — Perte d'un sponsor pour Alliance, mercato agité avant les playoffs du Major. ([revue du jour](../2026/12/2026-12-09.md))

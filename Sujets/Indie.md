@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-12** — Sea of Sorrow relance Silksong sur Steam — L'extension gratuite ramène environ 253 000 joueurs simultanés. ([revue du jour](../2026/12/2026-12-12.md))
+- **2026-12-12** — En bref : Golden Idol en physique, Vivid World, Sword and Fairy — Édition Deluxe chez Super Rare Games, Vivid World sur Switch fin décembre. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — Big Walk triomphe et appelle au boycott de Xbox — Meilleur jeu indé et Games for Impact, discours pro-BDS de House House. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-11** — Drunken Goddess Reflux, succès surprise de Steam — Plus de 500 000 ventes au lancement et plus de 128 000 joueurs simultanés. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-11** — Annonces indé : Besiege Together, Veera, Ovates of the Wheel, Sundown — Les révélations indépendantes des Game Awards. ([revue du jour](../2026/12/2026-12-11.md))

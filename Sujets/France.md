@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-12** — Clair Obscur: Expedition 33 promet le « plus grand concert de jeu vidéo » — La tournée symphonique de Sandfall finira en France en 2027. ([revue du jour](../2026/12/2026-12-12.md))
+- **2026-12-12** — Major de Singapour : 1win sort Vitality, FURIA élimine Spirit — L'équipe française tombe en quarts malgré son titre d'équipe de l'année. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — C2135, d'un studio de Versailles, ouvre les Game Awards — ArkRep dévoile un jeu d'action SF axé sur la course murale, sans date. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-11** — Rundisc dévoile The Fall of Sil Myrrha, Amplitude et Motion Twin datent leurs jeux — Nouveau jeu des créateurs de Chants of Sennaar, Humankind 2 et Windblown en mars 2027. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-10** — Tencent remet environ 448 millions d'euros dans Ubisoft — Accord en trois tranches, dont 350 M€ pour Vantage Studios, sous réserve des régulateurs. ([revue du jour](../2026/12/2026-12-10.md))
