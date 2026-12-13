@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-13** — Koei Tecmo annonce Romance of the Three Kingdoms XV — Le 15e épisode est en développement pour les 40 ans de la série, sans date ni plateformes. ([revue du jour](../2026/12/2026-12-13.md))
+- **2026-12-13** — En bref : vote Sega Universe, bêta de Nakwon, Tales of the Abyss Reprise — Sega fait voter pour 10 séries à relancer en 2027, Nakwon en bêta du 11 au 15 mars. ([revue du jour](../2026/12/2026-12-13.md))
+- **2026-12-13** — Transmédia : un film ToeJam & Earl chez Amazon — La société de Steph Curry produit l'adaptation, réalisée par Rudy Mancuso. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-12** — 007 First Light dépasse les 5 millions et lance un DLC gratuit — Contenu « You Only Live Once » et version Switch 2 en mars. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-12** — Final Fantasy VII Revelation réclamera au moins 250 Go — Plus que les quelque 215 Go de GTA 6 sur console. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-12** — En bref : Persona 6, KOTOR sans Game Pass, Crossfire, Dawnfire… — Héros de Persona 6 dévoilé, mention Game Pass de KOTOR retirée, Wandering Sword repoussé. ([revue du jour](../2026/12/2026-12-12.md))

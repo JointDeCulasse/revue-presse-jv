@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-13** — Suite : House House reverse les revenus de Untitled Goose Game au BDS — Après le retrait du jeu de l'Xbox Store, les recettes iront au mouvement de boycott. ([revue du jour](../2026/12/2026-12-13.md))
+- **2026-12-13** — Suite : sans Next Fest en février, des petits studios en difficulté — Imagination Port renonce à sa campagne et se sépare de recrues ; d'autres visent juin. ([revue du jour](../2026/12/2026-12-13.md))
+- **2026-12-13** — En bref : Witchbrook, Silver Pines, The Legend of Melda — Dernière romance de Witchbrook avant le 28 janvier, Silver Pines salué par ActuGaming. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-12** — Sea of Sorrow relance Silksong sur Steam — L'extension gratuite ramène environ 253 000 joueurs simultanés. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-12** — En bref : Golden Idol en physique, Vivid World, Sword and Fairy — Édition Deluxe chez Super Rare Games, Vivid World sur Switch fin décembre. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — Big Walk triomphe et appelle au boycott de Xbox — Meilleur jeu indé et Games for Impact, discours pro-BDS de House House. ([revue du jour](../2026/12/2026-12-11.md))

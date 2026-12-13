@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-13** — Suite : Arkane Lyon arrive à l'échéance sans repreneur annoncé — Fin de la consultation le 13 décembre ; Microsoft serait proche d'un accord avec un acheteur non nommé. ([revue du jour](../2026/12/2026-12-13.md))
+- **2026-12-13** — Suite : sans Next Fest en février, des petits studios en difficulté — Imagination Port renonce à sa campagne et se sépare de recrues ; d'autres visent juin. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-09** — Camouflaj redevient indépendant après son passage chez Meta — Le studio d'Arkham Shadow, plus de 30 salariés, débute avec Lumines Arise sur Quest 3. ([revue du jour](../2026/12/2026-12-09.md))
 - **2026-12-08** — Arkheron fermera 35 jours après son lancement, Bonfire Studios disparaît — Le battle royale de Rob Pardo, financé à hauteur de 80 millions de dollars, s'arrête le 31 décembre avec son studio d'une centaine de personnes. ([revue du jour](../2026/12/2026-12-08.md))
 - **2026-12-04** — Activision rachète Methodical Games pour le prochain Halo — Un studio de moins de 20 vétérans, fondé en 2022 et sans jeu sorti, devient l'équipe dédiée à Halo. ([revue du jour](../2026/12/2026-12-04.md))

@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-13** — Suite : Arkane Lyon arrive à l'échéance sans repreneur annoncé — Fin de la consultation le 13 décembre ; Microsoft serait proche d'un accord avec un acheteur non nommé. ([revue du jour](../2026/12/2026-12-13.md))
+- **2026-12-13** — Fortiche signe le court-métrage Valorant des Game Awards — Le studio parisien réalise « Operation Nightfall », 24 minutes qui lancent la saison 2027. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-12** — Clair Obscur: Expedition 33 promet le « plus grand concert de jeu vidéo » — La tournée symphonique de Sandfall finira en France en 2027. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-12** — Major de Singapour : 1win sort Vitality, FURIA élimine Spirit — L'équipe française tombe en quarts malgré son titre d'équipe de l'année. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — C2135, d'un studio de Versailles, ouvre les Game Awards — ArkRep dévoile un jeu d'action SF axé sur la course murale, sans date. ([revue du jour](../2026/12/2026-12-11.md))

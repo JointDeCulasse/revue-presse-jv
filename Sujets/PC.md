@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-13** — CD Projekt : de l'IA dans les outils, pas dans les jeux — Outils d'IA internes, contenu fait par des humains, moddeurs ajoutés aux crédits de Cyberpunk 2077. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-12** — Deadlock offre du charbon aux joueurs toxiques — Événement de Noël jusqu'au 12 janvier, environ 0,5 % des joueurs sur la liste des vilains. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-12** — Unreal Engine 5.9 : le web comme plateforme, l'IA dans l'éditeur — Nouvelle version du moteur d'Epic. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — En bref : Arkheron tente un dernier sauvetage, Exodus en démo, Reflex 2 — Bonfire tente de sauver son jeu, Reflex 2 arrive dans The Finals. ([revue du jour](../2026/12/2026-12-11.md))

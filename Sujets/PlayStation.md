@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-13** — Halo sur PS5 : une mise à jour Firefight gratuite le 15 décembre — Dix cartes coopératives pour Halo: Campaign Evolved ; Until Dawn 2 montré en démo jouable. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-12** — Deux prix pour Sony, Ratchet & Clank PS2 modernisé — Wolverine et Marvel Tokon primés, sauvegardes instantanées pour Ratchet le 15 décembre. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — Until Dawn 2 le 28 janvier, God of War: Laufey le 20 mai — Pas de grosse révélation Sony aux Game Awards, deux bandes-annonces. ([revue du jour](../2026/12/2026-12-11.md))
 - **2026-12-11** — En bref : budgets « dangereux » chez PlayStation, Jensen Huang à 1 dollar — Luis Villegas alerte sur les budgets et voit la solution dans l'IA. ([revue du jour](../2026/12/2026-12-11.md))
