@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-12-14](2026/12/2026-12-14.md) — FURIA remporte le Major de Singapour face à NAVI (3-1) · Fuite de données chez EVE Online, les comptes des joueurs exposés · Path of Exile 2 atteint 682 000 joueurs sur Steam pour sa 1.0
 - [2026-12-13](2026/12/2026-12-13.md) — Un sondage interne fuité montre des salariés Xbox qui doutent de leur direction · CD Projekt développe des outils d'IA mais garde un contenu fait par des humains · Finale du Major de Singapour entre NAVI et FURIA
 - [2026-12-12](2026/12/2026-12-12.md) — Unreal Engine 5.9 cible le navigateur et intègre des agents IA · Sea of Sorrow ramène Silksong à 253 000 joueurs sur Steam · Vitality éliminé du Major de Singapour par 1win
 - [2026-12-11](2026/12/2026-12-11.md) — GTA 6 sacré jeu de l'année aux Game Awards avec un record de huit prix · Nouveau BioShock, The Witcher 4 en 2028 et un nouvel Armored Core · Big Walk, meilleur jeu indé, appelle au boycott de Xbox

@@ -2,6 +2,10 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-14** — Path of Exile 2 atteint 682 000 joueurs pour sa version 1.0 — Nouveau record du jeu, 17e pic de l'histoire de Steam, sans atteindre le million visé. ([revue du jour](../2026/12/2026-12-14.md))
+- **2026-12-14** — Communauté : GZDoom archivé, un boss d'Armored Core vaincu 799 jours d'affilée — Le dépôt de GZDoom est archivé au profit d'UZDoom ; une streameuse clôt sa série sur Balteus. ([revue du jour](../2026/12/2026-12-14.md))
+- **2026-12-14** — EVE Online : une fuite de données expose les comptes des joueurs — E-mails, comptes et personnages aspirés ; mots de passe et paiements épargnés. ([revue du jour](../2026/12/2026-12-14.md))
+- **2026-12-14** — Escape from Tarkov hors ligne pour une durée indéterminée — Maintenance prolongée sans date de retour, à l'approche de la saison 2. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-13** — CD Projekt : de l'IA dans les outils, pas dans les jeux — Outils d'IA internes, contenu fait par des humains, moddeurs ajoutés aux crédits de Cyberpunk 2077. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-12** — Deadlock offre du charbon aux joueurs toxiques — Événement de Noël jusqu'au 12 janvier, environ 0,5 % des joueurs sur la liste des vilains. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-12** — Unreal Engine 5.9 : le web comme plateforme, l'IA dans l'éditeur — Nouvelle version du moteur d'Epic. ([revue du jour](../2026/12/2026-12-12.md))

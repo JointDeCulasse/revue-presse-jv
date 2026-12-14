@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-14** — EVE Online : une fuite de données expose les comptes des joueurs — E-mails, comptes et personnages aspirés via un identifiant interne, au risque de démasquer les espions du jeu. ([revue du jour](../2026/12/2026-12-14.md))
+- **2026-12-14** — Escape from Tarkov hors ligne pour une durée indéterminée — Une maintenance de six heures prolongée sans date de retour ; compensation promise à tous les joueurs. ([revue du jour](../2026/12/2026-12-14.md))
+- **2026-12-14** — Microsoft Solitaire double le prix de son abonnement — L'abonnement annuel sans publicité passe à 20 dollars. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-13** — Xbox : un sondage interne révèle une équipe qui doute de sa direction — La confiance envers la direction tombe à 53/100 et l'appartenance à 47 dans un sondage salarié qui a fuité. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-13** — CD Projekt : de l'IA dans les outils, pas dans les jeux — Le studio crée des outils d'IA internes, promet un contenu fait par des humains et se dit ouvert aux rachats. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-13** — Disparition de Jun Maeda, créateur de Clannad — Le cofondateur de Key, figure du visual novel, est mort le 28 novembre à 51 ans. ([revue du jour](../2026/12/2026-12-13.md))

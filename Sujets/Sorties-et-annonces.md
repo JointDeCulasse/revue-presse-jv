@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-14** — The Witcher 4 et Injustice 3 : les coulisses du casting — Lady Gaga joue Aurelia Vanderhoff ; Roger Craig Smith sera Batman dans Injustice 3 et peut-être chez Rocksteady. ([revue du jour](../2026/12/2026-12-14.md))
+- **2026-12-14** — Marathon : du JcE le 15 décembre, une nouvelle carte en mars — Cryo Archive arrive dans le mode Expeditions, avant une nouvelle carte en mars 2027. ([revue du jour](../2026/12/2026-12-14.md))
+- **2026-12-14** — En bref : Doja Cat dans 007 First Light, bêta de Vindictus, Honkai x Zenless — DLC Crown of Aleph, bêta PS5 début 2027, crossover le 23 décembre. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-13** — Koei Tecmo annonce Romance of the Three Kingdoms XV — Le 15e épisode est en développement pour les 40 ans de la série, sans date ni plateformes. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-13** — En bref : vote Sega Universe, bêta de Nakwon, Tales of the Abyss Reprise — Sega fait voter pour 10 séries à relancer en 2027, Nakwon en bêta du 11 au 15 mars. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-13** — Transmédia : un film ToeJam & Earl chez Amazon — La société de Steph Curry produit l'adaptation, réalisée par Rudy Mancuso. ([revue du jour](../2026/12/2026-12-13.md))

@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-14** — FURIA championne du Major de Singapour — FURIA bat NAVI 3-1 en finale et offre au Brésil un Major dix ans après le précédent ; molodoy élu MVP. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-13** — Major de Singapour : finale NAVI-FURIA ce dimanche — NAVI a battu G2 2-0 et FURIA The One 2-0 ; finale en BO5 pour 500 000 dollars. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-12** — Major de Singapour : 1win sort Vitality, FURIA élimine Spirit — Demi-finales NAVI, G2, 1win et FURIA ; IEM Brazil 2027 à Rio. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — Vitality meilleure équipe de l'année, NAVI et G2 en demi-finale du Major — Prix esport des Game Awards et quarts du PGL Major Singapore. ([revue du jour](../2026/12/2026-12-11.md))

@@ -2,6 +2,7 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-14** — Ancestors passe à l'Unreal Engine 5 sur Xbox Series, un Developer Direct attendu en janvier — Mise à jour gratuite avec mode photo ; Pure Xbox mise sur un Developer Direct le 14 ou le 21 janvier. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-13** — Xbox : un sondage interne révèle une équipe qui doute de sa direction — La confiance envers la direction tombe à 53/100 et l'appartenance à 47 dans un sondage salarié qui a fuité. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-13** — Six jeux déjà confirmés pour le Game Pass en janvier — Stranger Than Heaven mène la liste, plus de vingt sorties Xbox du 14 au 18 décembre. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-13** — Suite : House House reverse les revenus de Untitled Goose Game au BDS — Après le retrait du jeu de l'Xbox Store, les recettes iront au mouvement de boycott. ([revue du jour](../2026/12/2026-12-13.md))
