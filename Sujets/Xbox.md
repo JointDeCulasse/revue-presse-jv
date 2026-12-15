@@ -1,6 +1,8 @@
 # Xbox
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-15** — Racers Paradise montré, trois derniers jeux Game Pass de l'année — Quinze minutes de l'extension Okinawa de Forza Horizon 6 et trois ajouts Game Pass du 15 au 17 décembre. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — Xbox bannit par erreur des joueurs de GTA 6 à cause d'un succès — Microsoft rétablit les comptes suspendus par sa modération automatique. ([revue du jour](../2026/12/2026-12-15.md))
 
 - **2026-12-14** — Ancestors passe à l'Unreal Engine 5 sur Xbox Series, un Developer Direct attendu en janvier — Mise à jour gratuite avec mode photo ; Pure Xbox mise sur un Developer Direct le 14 ou le 21 janvier. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-13** — Xbox : un sondage interne révèle une équipe qui doute de sa direction — La confiance envers la direction tombe à 53/100 et l'appartenance à 47 dans un sondage salarié qui a fuité. ([revue du jour](../2026/12/2026-12-13.md))

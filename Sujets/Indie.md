@@ -1,6 +1,9 @@
 # Jeux indépendants
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-15** — Discovery Days veut remplacer le Steam Next Fest de février — Lucy James lance du 22 février au 1er mars 2027 une vitrine sélectionnée par des humains sur Player.gg. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — En bref : Dusk en coop, The Invincible sur Switch, patch pour Silksong — Dusk reçoit un mode coopératif, The Invincible sort sur Switch et Silksong est corrigé. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — Nintendo part en guerre contre l'« eShop slop » — Les nouvelles règles de l'eShop visent les jeux bâclés et produits à la chaîne. ([revue du jour](../2026/12/2026-12-15.md))
 
 - **2026-12-13** — Suite : House House reverse les revenus de Untitled Goose Game au BDS — Après le retrait du jeu de l'Xbox Store, les recettes iront au mouvement de boycott. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-13** — Suite : sans Next Fest en février, des petits studios en difficulté — Imagination Port renonce à sa campagne et se sépare de recrues ; d'autres visent juin. ([revue du jour](../2026/12/2026-12-13.md))

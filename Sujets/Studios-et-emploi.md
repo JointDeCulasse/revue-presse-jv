@@ -1,6 +1,8 @@
 # Studios & emploi (rachats, licenciements, fermetures)
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-15** — nWay (Power Rangers: Battle for the Grid) ferme — Après un virage Web3 et NFT, le studio ferme et ses serveurs s'arrêtent le 31 décembre. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — Quatre ans de licenciements en moins de trois minutes — Une vidéo condense plus de 50 000 licenciements, avec une projection 2026 relevée à 14 666. ([revue du jour](../2026/12/2026-12-15.md))
 
 - **2026-12-13** — Suite : Arkane Lyon arrive à l'échéance sans repreneur annoncé — Fin de la consultation le 13 décembre ; Microsoft serait proche d'un accord avec un acheteur non nommé. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-13** — Suite : sans Next Fest en février, des petits studios en difficulté — Imagination Port renonce à sa campagne et se sépare de recrues ; d'autres visent juin. ([revue du jour](../2026/12/2026-12-13.md))

@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-12-15](2026/12/2026-12-15.md) — Larian montrera 90 minutes de Divinity le 22 avril à la PAX East · Nintendo durcit les règles de l'eShop contre les jeux bâclés · nWay (Power Rangers: Battle for the Grid) ferme ses portes
 - [2026-12-14](2026/12/2026-12-14.md) — FURIA remporte le Major de Singapour face à NAVI (3-1) · Fuite de données chez EVE Online, les comptes des joueurs exposés · Path of Exile 2 atteint 682 000 joueurs sur Steam pour sa 1.0
 - [2026-12-13](2026/12/2026-12-13.md) — Un sondage interne fuité montre des salariés Xbox qui doutent de leur direction · CD Projekt développe des outils d'IA mais garde un contenu fait par des humains · Finale du Major de Singapour entre NAVI et FURIA
 - [2026-12-12](2026/12/2026-12-12.md) — Unreal Engine 5.9 cible le navigateur et intègre des agents IA · Sea of Sorrow ramène Silksong à 253 000 joueurs sur Steam · Vitality éliminé du Major de Singapour par 1win

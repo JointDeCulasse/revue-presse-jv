@@ -1,6 +1,10 @@
 # Sorties & annonces
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-15** — Divinity : 90 minutes de gameplay à la PAX East — Larian montrera le 22 avril 2027 une longue démo non montée et promet un jeu plus ouvert que Baldur's Gate 3. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — Remake de KOTOR : même histoire, nouveau système — Saber garde la trame mais réécrit les dialogues, ajoute des choix et abandonne les règles D&D. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — Suite : The Witcher 4, entre secret bien gardé et fans divisés — Le casting de Lady Gaga divise, CD Projekt veut honorer toutes les fins de The Witcher 3. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — En bref : Sword & Fairy, They Are Here, Danganronpa 2×2, WoW retardé — Le remake Sword & Fairy daté au 28 mai 2027, They Are Here au 4 février, patch de WoW repoussé. ([revue du jour](../2026/12/2026-12-15.md))
 
 - **2026-12-14** — The Witcher 4 et Injustice 3 : les coulisses du casting — Lady Gaga joue Aurelia Vanderhoff ; Roger Craig Smith sera Batman dans Injustice 3 et peut-être chez Rocksteady. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-14** — Marathon : du JcE le 15 décembre, une nouvelle carte en mars — Cryo Archive arrive dans le mode Expeditions, avant une nouvelle carte en mars 2027. ([revue du jour](../2026/12/2026-12-14.md))

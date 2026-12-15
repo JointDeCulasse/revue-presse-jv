@@ -1,6 +1,8 @@
 # Nintendo
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-15** — Trois jeux SNES ajoutés au Switch Online — Dragon View, Mr. Nutz et Umihara Kawase rejoignent le catalogue, la bordure devient désactivable. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — Nintendo part en guerre contre l'« eShop slop » — Nintendo peut désormais retirer les jeux bâclés, copiés ou produits en masse de l'eShop. ([revue du jour](../2026/12/2026-12-15.md))
 
 - **2026-12-13** — Spyro: A Realm Beyond en game-key card sur Switch 2 — L'édition physique Switch 2 ne contiendra pas le jeu complet, contrairement aux disques PS5 et Xbox. ([revue du jour](../2026/12/2026-12-13.md))
 - **2026-12-11** — The Duskbloods le 18 mars 2027, avec une Switch 2 aux couleurs du jeu — Exclusivité FromSoftware datée, console édition limitée et amiibo. ([revue du jour](../2026/12/2026-12-11.md))

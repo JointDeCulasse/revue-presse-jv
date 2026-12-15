@@ -1,6 +1,10 @@
 # Industrie & business
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-15** — Nintendo part en guerre contre l'« eShop slop » — De nouvelles règles interdisent les jeux bâclés, copiés ou produits en masse sur l'eShop, avec retrait possible même après validation. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — Xbox bannit par erreur des joueurs de GTA 6 à cause d'un succès — La modération automatique a suspendu des comptes pour un succès au nom grossier, Microsoft corrige et rétablit les comptes. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — IA : Epic juge GTA 6 à portée de l'IA, Saber et Toys for Bob s'en passent — Le COO d'Epic vante l'IA tandis que les équipes de KOTOR et Spyro affirment n'en utiliser aucune. ([revue du jour](../2026/12/2026-12-15.md))
+- **2026-12-15** — Rahul Kohli (Saros) prêt à renoncer aux jeux vidéo — Harcelé depuis l'annonce du jeu, l'acteur primé aux Game Awards dit pouvoir ne plus jouer dans un jeu. ([revue du jour](../2026/12/2026-12-15.md))
 
 - **2026-12-14** — EVE Online : une fuite de données expose les comptes des joueurs — E-mails, comptes et personnages aspirés via un identifiant interne, au risque de démasquer les espions du jeu. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-14** — Escape from Tarkov hors ligne pour une durée indéterminée — Une maintenance de six heures prolongée sans date de retour ; compensation promise à tous les joueurs. ([revue du jour](../2026/12/2026-12-14.md))

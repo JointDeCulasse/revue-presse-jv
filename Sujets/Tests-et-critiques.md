@@ -1,6 +1,7 @@
 # Tests & critiques
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-15** — Dawn of War IV convainc, Stage Tour divise — ActuGaming salue Dawn of War IV, Stage Tour partage Push Square et Nintendo Life. ([revue du jour](../2026/12/2026-12-15.md))
 
 - **2026-12-12** — GTA 6 perd son 99 sur Metacritic, Barbie Rewind étrillé — GTA 6 reste au sommet, Nintendo Life sévère avec la compilation Barbie. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — Game Awards 2026 : GTA 6 rafle presque tout — Phantom Blade Zero, The Blood of Dawnwalker, Pokopia et Big Walk parmi les autres lauréats. ([revue du jour](../2026/12/2026-12-11.md))
