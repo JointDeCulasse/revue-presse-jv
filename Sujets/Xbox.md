@@ -1,6 +1,8 @@
 # Xbox
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-16** — Xbox Labs réécrit l'application Xbox PC en Rust — Premier projet de la cellule expérimentale, nettement plus rapide et plus légère. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — Bandai Namco et FromSoftware rejoignent le « disc to digital » d'Xbox — Leurs disques deviennent convertibles en licences numériques ; Square Enix reste absent. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-15** — Racers Paradise montré, trois derniers jeux Game Pass de l'année — Quinze minutes de l'extension Okinawa de Forza Horizon 6 et trois ajouts Game Pass du 15 au 17 décembre. ([revue du jour](../2026/12/2026-12-15.md))
 - **2026-12-15** — Xbox bannit par erreur des joueurs de GTA 6 à cause d'un succès — Microsoft rétablit les comptes suspendus par sa modération automatique. ([revue du jour](../2026/12/2026-12-15.md))
 

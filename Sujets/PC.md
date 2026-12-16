@@ -2,6 +2,9 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-16** — Xbox Labs réécrit l'application Xbox PC en Rust — Jusqu'à 60 % de chargement en moins et 70 % de mémoire économisée, en préversion Insiders. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — En bref : Marvel Rivals sanctionne, Subnautica 2 avait un plan B, Rocket League vers l'UE6 ? — Bans contre le sabotage en classé, fin de secours pour Subnautica 2, rumeur d'Unreal Engine 6 pour Rocket League. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — Sur Steam, le temps passé sur les nouveautés recule pour la troisième année — Steam Replay montre des joueurs fidèles aux jeux anciens. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-14** — Path of Exile 2 atteint 682 000 joueurs pour sa version 1.0 — Nouveau record du jeu, 17e pic de l'histoire de Steam, sans atteindre le million visé. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-14** — Communauté : GZDoom archivé, un boss d'Armored Core vaincu 799 jours d'affilée — Le dépôt de GZDoom est archivé au profit d'UZDoom ; une streameuse clôt sa série sur Balteus. ([revue du jour](../2026/12/2026-12-14.md))
 - **2026-12-14** — EVE Online : une fuite de données expose les comptes des joueurs — E-mails, comptes et personnages aspirés ; mots de passe et paiements épargnés. ([revue du jour](../2026/12/2026-12-14.md))

@@ -1,6 +1,9 @@
 # Industrie & business
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-16** — Sur Steam, le temps passé sur les nouveautés recule pour la troisième année — Steam Replay revient et les joueurs restent surtout sur des jeux anciens. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — Roblox impose des publicités avant les jeux mobiles, les créateurs protestent — Des pubs vidéo passables après cinq secondes, testées sur mobile sans possibilité de refus. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — En bref : un film satirique sur Halo, disparition de Thomas Westin, gumi revient au jeu — Amazon prépare un film sur les débuts de Halo, l'accessibilité perd un pionnier, gumi se recentre après ses pertes crypto. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-15** — Nintendo part en guerre contre l'« eShop slop » — De nouvelles règles interdisent les jeux bâclés, copiés ou produits en masse sur l'eShop, avec retrait possible même après validation. ([revue du jour](../2026/12/2026-12-15.md))
 - **2026-12-15** — Xbox bannit par erreur des joueurs de GTA 6 à cause d'un succès — La modération automatique a suspendu des comptes pour un succès au nom grossier, Microsoft corrige et rétablit les comptes. ([revue du jour](../2026/12/2026-12-15.md))
 - **2026-12-15** — IA : Epic juge GTA 6 à portée de l'IA, Saber et Toys for Bob s'en passent — Le COO d'Epic vante l'IA tandis que les équipes de KOTOR et Spyro affirment n'en utiliser aucune. ([revue du jour](../2026/12/2026-12-15.md))

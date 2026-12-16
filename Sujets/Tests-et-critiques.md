@@ -1,6 +1,7 @@
 # Tests & critiques
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-16** — Queen's Domain confirme, Professor Layton déçoit — ActuGaming encense Queen's Domain, Nintendo Life tiède sur Layton et critique l'usage de l'IA par Level-5. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-15** — Dawn of War IV convainc, Stage Tour divise — ActuGaming salue Dawn of War IV, Stage Tour partage Push Square et Nintendo Life. ([revue du jour](../2026/12/2026-12-15.md))
 
 - **2026-12-12** — GTA 6 perd son 99 sur Metacritic, Barbie Rewind étrillé — GTA 6 reste au sommet, Nintendo Life sévère avec la compilation Barbie. ([revue du jour](../2026/12/2026-12-12.md))

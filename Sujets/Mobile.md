@@ -2,6 +2,8 @@
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
 
+- **2026-12-16** — Roblox impose des publicités avant les jeux mobiles, les créateurs protestent — Test de pubs vidéo avant les expériences gratuites, 70 % des revenus aux créateurs mais sans possibilité de refus. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — Demon Slayer: Kengeki sur iOS au printemps 2027 — Le jeu mobile Demon Slayer est daté sur l'App Store. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-11-15** — Escape from Tarkov aura un jeu mobile en vue du dessus — un shooter d'extraction présenté l'an prochain, selon Nikita Buyanov. ([revue du jour](../2026/11/2026-11-15.md))
 - **2026-11-15** — Umamusume devient partenaire du Grand Prix du Japon de F1 — Cygames s'offre un virage de Suzuka, un stand et un concert. ([revue du jour](../2026/11/2026-11-15.md))
 - **2026-11-12** — L'Europe veut encadrer loot boxes et monnaies virtuelles — Le Digital Fairness Act proposé viserait loot boxes, monnaies virtuelles, pay-to-win et récompenses quotidiennes. ([revue du jour](../2026/11/2026-11-12.md))

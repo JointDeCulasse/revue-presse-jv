@@ -1,6 +1,10 @@
 # Jeux indépendants
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-16** — Vampire Survivors annonce ses dernières mises à jour, poncle édite Crushed Nuts — Feuille de route finale avec une collab Terraria, et un brawler de robots de Clever Beans. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — s&box, le successeur de Garry's Mod, passe en free-to-play — Facepunch rend sa plateforme gratuite après un lancement difficile. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — En bref : BOKURA sur PlayStation, Whisk et WheelMates datés — BOKURA sort sur PS5/PS4, Whisk le 18 février et WheelMates le 17 février 2027. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — Queen's Domain confirme, Professor Layton déçoit — ActuGaming classe Queen's Domain parmi les meilleurs jeux de 2026. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-15** — Discovery Days veut remplacer le Steam Next Fest de février — Lucy James lance du 22 février au 1er mars 2027 une vitrine sélectionnée par des humains sur Player.gg. ([revue du jour](../2026/12/2026-12-15.md))
 - **2026-12-15** — En bref : Dusk en coop, The Invincible sur Switch, patch pour Silksong — Dusk reçoit un mode coopératif, The Invincible sort sur Switch et Silksong est corrigé. ([revue du jour](../2026/12/2026-12-15.md))
 - **2026-12-15** — Nintendo part en guerre contre l'« eShop slop » — Les nouvelles règles de l'eShop visent les jeux bâclés et produits à la chaîne. ([revue du jour](../2026/12/2026-12-15.md))

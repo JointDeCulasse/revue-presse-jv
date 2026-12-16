@@ -1,6 +1,11 @@
 # Sorties & annonces
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-16** — 007 First Light passe les 5 millions et arrive sur Amazon Luna — Le jeu d'IO Interactive dépasse 5 millions de ventes et rejoint l'offre Prime de Luna. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — Pragmata dépasse les 3 millions de ventes — Nouveau palier pour la licence de Capcom. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — Overwatch : Tracer se fiance et un nouveau héros fait son coming out — Blizzard affiche un message « Love Wins ». ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — Suite : The Witcher 4, Lady Gaga s'exprime et la Switch 2 pas exclue — CD Projekt juge trop tôt pour parler d'une version Switch 2. ([revue du jour](../2026/12/2026-12-16.md))
+- **2026-12-16** — En bref : Tainted Grail, Monster Jam Mania, Tales of the Abyss, Danganronpa qui fuite — Annonces d'Awaken Realms et Milestone, équipe d'origine pour Tales of the Abyss, spoilers de Danganronpa 2×2. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-15** — Divinity : 90 minutes de gameplay à la PAX East — Larian montrera le 22 avril 2027 une longue démo non montée et promet un jeu plus ouvert que Baldur's Gate 3. ([revue du jour](../2026/12/2026-12-15.md))
 - **2026-12-15** — Remake de KOTOR : même histoire, nouveau système — Saber garde la trame mais réécrit les dialogues, ajoute des choix et abandonne les règles D&D. ([revue du jour](../2026/12/2026-12-15.md))
 - **2026-12-15** — Suite : The Witcher 4, entre secret bien gardé et fans divisés — Le casting de Lady Gaga divise, CD Projekt veut honorer toutes les fins de The Witcher 3. ([revue du jour](../2026/12/2026-12-15.md))
