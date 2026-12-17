@@ -1,6 +1,8 @@
 # PC
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Squadron 42 sortira le 30 juin 2027 — Cloud Imperium date enfin sa campagne solo sur Steam. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — En bref : premier « martyr » de Path of Exile 2, une Nvidia Shield en vue ? — Sacrifice d'un personnage niveau 100 et nom de code d'une nouvelle Shield. ([revue du jour](../2026/12/2026-12-17.md))
 
 - **2026-12-16** — Xbox Labs réécrit l'application Xbox PC en Rust — Jusqu'à 60 % de chargement en moins et 70 % de mémoire économisée, en préversion Insiders. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — En bref : Marvel Rivals sanctionne, Subnautica 2 avait un plan B, Rocket League vers l'UE6 ? — Bans contre le sabotage en classé, fin de secours pour Subnautica 2, rumeur d'Unreal Engine 6 pour Rocket League. ([revue du jour](../2026/12/2026-12-16.md))

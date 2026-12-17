@@ -1,6 +1,7 @@
 # Mobile
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — En bref : Tainted Grail précisé, Silver Palace, Sunsoft, dates de janvier-février — Le gacha Silver Palace dépasse 11 millions de téléchargements sur PS5, PC et mobile en environ 24 heures. ([revue du jour](../2026/12/2026-12-17.md))
 
 - **2026-12-16** — Roblox impose des publicités avant les jeux mobiles, les créateurs protestent — Test de pubs vidéo avant les expériences gratuites, 70 % des revenus aux créateurs mais sans possibilité de refus. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — Demon Slayer: Kengeki sur iOS au printemps 2027 — Le jeu mobile Demon Slayer est daté sur l'App Store. ([revue du jour](../2026/12/2026-12-16.md))

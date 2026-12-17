@@ -1,6 +1,7 @@
 # Consoles & hardware
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Panic baisse le prix de la Playdate à 199 $ — Seule console moins chère en fin d'année qu'au début. ([revue du jour](../2026/12/2026-12-17.md))
 
 - **2026-12-12** — DDR5 : cinq semaines de baisse des prix spot — Les prix de gros reculent, mais la fin de la pénurie n'est pas acquise. ([revue du jour](../2026/12/2026-12-12.md))
 - **2026-12-11** — The Duskbloods le 18 mars 2027, avec une Switch 2 aux couleurs du jeu — Une Switch 2 édition limitée sort le même jour que le jeu. ([revue du jour](../2026/12/2026-12-11.md))

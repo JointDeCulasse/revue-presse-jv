@@ -1,6 +1,8 @@
 # Studios & emploi (rachats, licenciements, fermetures)
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Halo : Pierre Hintze quitte Halo Studios, un ancien de Bungie rejoint Methodical Games — CJ Cowan (Halo 2, 3, ODST, Reach) devient directeur narratif du studio d'Activision. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — Suite : 1047 Games rend Empulse gratuit et offrira son prochain jeu aux acheteurs — Empulse passe en free-to-play le 16 mars 2027. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-16** — 1047 Games a failli fermer après l'échec de Splitgate 2 — Les fondateurs détaillent leurs erreurs ; le studio compte environ 25 personnes et relance le matchmaking fin janvier. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — Ubisoft recrute le patron de Total War pour Rayman, Prince of Persia et Beyond Good & Evil — Roger Collum prend la tête de la Creative House 4. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-15** — nWay (Power Rangers: Battle for the Grid) ferme — Après un virage Web3 et NFT, le studio ferme et ses serveurs s'arrêtent le 31 décembre. ([revue du jour](../2026/12/2026-12-15.md))

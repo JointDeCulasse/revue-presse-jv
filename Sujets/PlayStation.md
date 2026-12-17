@@ -1,6 +1,7 @@
 # PlayStation
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Marathon aura une « Free Starter Edition » gratuite en mars 2027 — Bungie tente de relancer son extraction shooter avec la mise à jour Evolved. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-16** — PS Plus : 2,5 milliards d'heures en 2026, Until Dawn 2 bloqué à 30 i/s — Sony promet une grosse année 2027, six retraits le 19 janvier, Until Dawn 2 à 30 i/s même sur PS5 Pro. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-15** — Onimusha passe les 2 millions, Ratchet & Clank PS2 avec un platine PS5 — Capcom offre une tenue pour fêter ses ventes, Ratchet arrive dans le PS Plus Premium avec de nouveaux trophées. ([revue du jour](../2026/12/2026-12-15.md))
 

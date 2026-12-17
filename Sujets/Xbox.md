@@ -1,6 +1,8 @@
 # Xbox
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Halo : Pierre Hintze quitte Halo Studios, un ancien de Bungie rejoint Methodical Games — Codirection Conn/Hession chez Halo Studios, CJ Cowan chez Methodical. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — Suite : Boomerang Fu retiré du Xbox Store en soutien au boycott — Cranky Watermelon rejoint la liste des jeux indé retirés de la boutique Xbox. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-16** — Xbox Labs réécrit l'application Xbox PC en Rust — Premier projet de la cellule expérimentale, nettement plus rapide et plus légère. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — Bandai Namco et FromSoftware rejoignent le « disc to digital » d'Xbox — Leurs disques deviennent convertibles en licences numériques ; Square Enix reste absent. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-15** — Racers Paradise montré, trois derniers jeux Game Pass de l'année — Quinze minutes de l'extension Okinawa de Forza Horizon 6 et trois ajouts Game Pass du 15 au 17 décembre. ([revue du jour](../2026/12/2026-12-15.md))

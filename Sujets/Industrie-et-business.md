@@ -1,6 +1,8 @@
 # Industrie & business
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Suite : EA et Savvy Games Group fusionnent officiellement en Savvy Entertainment — Le PIF réunit EA et Savvy (Scopely) sous la direction d'Andrew Wilson, sous réserve des régulateurs. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — Game Awards : Keighley aurait exigé que Saber paie pour garder KOTOR — Selon Bloomberg, après la fuite de sa bande-annonce, le remake n'a gardé un créneau qu'au prix d'un paiement. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-16** — Sur Steam, le temps passé sur les nouveautés recule pour la troisième année — Steam Replay revient et les joueurs restent surtout sur des jeux anciens. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — Roblox impose des publicités avant les jeux mobiles, les créateurs protestent — Des pubs vidéo passables après cinq secondes, testées sur mobile sans possibilité de refus. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — En bref : un film satirique sur Halo, disparition de Thomas Westin, gumi revient au jeu — Amazon prépare un film sur les débuts de Halo, l'accessibilité perd un pionnier, gumi se recentre après ses pertes crypto. ([revue du jour](../2026/12/2026-12-16.md))

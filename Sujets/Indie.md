@@ -1,6 +1,9 @@
 # Jeux indépendants
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Panic baisse le prix de la Playdate à 199 $ — Une « relance » permise par un partenariat avec Teenage Engineering, d'abord aux États-Unis. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — Suite : Boomerang Fu retiré du Xbox Store en soutien au boycott — Après Untitled Goose Game, Celeste et TowerFall. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — En bref : ReVamp sur consoles, Bless You Again daté, Raider Kid salué — Bless You Again le 26 janvier 2027 ; retour sur la création de Big Walk. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-16** — Vampire Survivors annonce ses dernières mises à jour, poncle édite Crushed Nuts — Feuille de route finale avec une collab Terraria, et un brawler de robots de Clever Beans. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — s&box, le successeur de Garry's Mod, passe en free-to-play — Facepunch rend sa plateforme gratuite après un lancement difficile. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — En bref : BOKURA sur PlayStation, Whisk et WheelMates datés — BOKURA sort sur PS5/PS4, Whisk le 18 février et WheelMates le 17 février 2027. ([revue du jour](../2026/12/2026-12-16.md))

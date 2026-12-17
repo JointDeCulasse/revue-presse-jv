@@ -1,6 +1,7 @@
 # Scène française
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Lost Records: Bloom & Rage, de Don't Nod, adapté en série — Story Kitchen prépare la série, après Life is Strange. ([revue du jour](../2026/12/2026-12-17.md))
 
 - **2026-12-16** — Ubisoft recrute le patron de Total War pour Rayman, Prince of Persia et Beyond Good & Evil — Roger Collum quitte Creative Assembly pour diriger la Creative House 4 d'Ubisoft. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-13** — Suite : Arkane Lyon arrive à l'échéance sans repreneur annoncé — Fin de la consultation le 13 décembre ; Microsoft serait proche d'un accord avec un acheteur non nommé. ([revue du jour](../2026/12/2026-12-13.md))

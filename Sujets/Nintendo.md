@@ -1,6 +1,7 @@
 # Nintendo
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Bilan annuel Switch en janvier, Ridge Racer 2 et mises à jour Switch 2 — Ridge Racer 2 arrive pour la première fois sur console de salon ; RCT3 et Guardians améliorés sur Switch 2. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-16** — Un Nintendo Direct Metroid Ravenous le 7 janvier — Une quinzaine de minutes à 15 h (heure de Paris), et Nintendo Today! passe en 5.0. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — En bref : VRR en mode TV pour Stellar Blade et Warframe, pas de Nintendo aux New York Game Awards — Mises à jour Switch 2 et aucun jeu Nintendo nommé au GOTY new-yorkais. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-15** — Trois jeux SNES ajoutés au Switch Online — Dragon View, Mr. Nutz et Umihara Kawase rejoignent le catalogue, la bordure devient désactivable. ([revue du jour](../2026/12/2026-12-15.md))

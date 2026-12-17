@@ -1,6 +1,12 @@
 # Sorties & annonces
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-17** — Squadron 42 sortira le 30 juin 2027 — La campagne solo de Star Citizen a enfin une date sur Steam. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — Marathon aura une « Free Starter Edition » gratuite en mars 2027 — Bungie l'associe à la mise à jour Evolved. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — Mega Man: Dual Override daté au 23 avril 2027 — Sur PS5, PS4, Xbox Series, Switch 2 et Switch, avec le retour de huit Robot Masters. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — Falcom annonce Trails beyond the Horizon II et deux remakes — Sur PS5, Switch 2 et PC, plus les remakes de Sky the 3rd et Trails from Zero. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — DokeV se remontre et confirme 2028 — Nouvelle vidéo de gameplay de Pearl Abyss. ([revue du jour](../2026/12/2026-12-17.md))
+- **2026-12-17** — En bref : Tainted Grail précisé, Silver Palace, Sunsoft, dates de janvier-février — Tainted Grail final au printemps 2027, Silver Palace à 11 millions de téléchargements. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-16** — 007 First Light passe les 5 millions et arrive sur Amazon Luna — Le jeu d'IO Interactive dépasse 5 millions de ventes et rejoint l'offre Prime de Luna. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — Pragmata dépasse les 3 millions de ventes — Nouveau palier pour la licence de Capcom. ([revue du jour](../2026/12/2026-12-16.md))
 - **2026-12-16** — Overwatch : Tracer se fiance et un nouveau héros fait son coming out — Blizzard affiche un message « Love Wins ». ([revue du jour](../2026/12/2026-12-16.md))
