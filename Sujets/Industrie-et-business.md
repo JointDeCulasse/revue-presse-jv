@@ -1,6 +1,8 @@
 # Industrie & business
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-18** — GTA 6, plus gros lancement de l'histoire aux États-Unis, dope un novembre record — 7,14 milliards de dollars dépensés en novembre (+31 %) selon Circana. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Suite : Paradox aurait rendu l'IA obligatoire pour ses salariés — Selon Vertical Slice, refuser aurait des conséquences ; l'éditeur regrette le ton mais garde le cap. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Suite : EA et Savvy Games Group fusionnent officiellement en Savvy Entertainment — Le PIF réunit EA et Savvy (Scopely) sous la direction d'Andrew Wilson, sous réserve des régulateurs. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-17** — Game Awards : Keighley aurait exigé que Saber paie pour garder KOTOR — Selon Bloomberg, après la fuite de sa bande-annonce, le remake n'a gardé un créneau qu'au prix d'un paiement. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-16** — Sur Steam, le temps passé sur les nouveautés recule pour la troisième année — Steam Replay revient et les joueurs restent surtout sur des jeux anciens. ([revue du jour](../2026/12/2026-12-16.md))

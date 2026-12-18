@@ -1,6 +1,10 @@
 # Studios & emploi (rachats, licenciements, fermetures)
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-18** — GameMaker licencie et change de modèle économique — Nombre de départs non précisé, équipe resserrée autour du moteur. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Blackbird Interactive se syndique au Canada — 160 salariés de trois provinces rejoignent CWA Canada. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Rand Miller, cocréateur de Myst, prend sa retraite — Hannah Gamiel devient PDG de Cyan. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Thief VR : les déboires financiers de Maze Theory révélés — Actifs cédés pour 40 000 livres après un jeu aux revenus vingt fois inférieurs aux prévisions. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Halo : Pierre Hintze quitte Halo Studios, un ancien de Bungie rejoint Methodical Games — CJ Cowan (Halo 2, 3, ODST, Reach) devient directeur narratif du studio d'Activision. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-17** — Suite : 1047 Games rend Empulse gratuit et offrira son prochain jeu aux acheteurs — Empulse passe en free-to-play le 16 mars 2027. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-16** — 1047 Games a failli fermer après l'échec de Splitgate 2 — Les fondateurs détaillent leurs erreurs ; le studio compte environ 25 personnes et relance le matchmaking fin janvier. ([revue du jour](../2026/12/2026-12-16.md))

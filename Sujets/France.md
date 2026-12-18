@@ -1,6 +1,9 @@
 # Scène française
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-18** — Clair Obscur remplit le Stade de France en deux jours — 80 000 places vendues pour le 29 juillet 2028, une seconde date ajoutée la veille. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Detroit: Become Human dépasse les 20 millions de ventes — Environ cinq millions de plus en un an pour le jeu de Quantic Dream. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Clutch, le jeu de course de Focus sur la Côte d'Azur, se laisse essayer — Maverick Games mise sur l'histoire et se passe d'IA générative. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Lost Records: Bloom & Rage, de Don't Nod, adapté en série — Story Kitchen prépare la série, après Life is Strange. ([revue du jour](../2026/12/2026-12-17.md))
 
 - **2026-12-16** — Ubisoft recrute le patron de Total War pour Rayman, Prince of Persia et Beyond Good & Evil — Roger Collum quitte Creative Assembly pour diriger la Creative House 4 d'Ubisoft. ([revue du jour](../2026/12/2026-12-16.md))

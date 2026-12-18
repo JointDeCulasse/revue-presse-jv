@@ -1,6 +1,9 @@
 # PC
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-18** — Suite : Paradox aurait rendu l'IA obligatoire pour ses salariés — Une réunion interne tendue après la polémique Crusader Kings 3. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Company of Heroes: Definitive Edition le 11 février 2027 — Relic et Blackbird modernisent le jeu de stratégie de 2006. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Une énigme de Noita aurait cédé à l'IA après sept ans — Le code des « yeux » percé à l'aide de modèles de langage. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Squadron 42 sortira le 30 juin 2027 — Cloud Imperium date enfin sa campagne solo sur Steam. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-17** — En bref : premier « martyr » de Path of Exile 2, une Nvidia Shield en vue ? — Sacrifice d'un personnage niveau 100 et nom de code d'une nouvelle Shield. ([revue du jour](../2026/12/2026-12-17.md))
 

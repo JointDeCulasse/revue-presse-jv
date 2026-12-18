@@ -1,6 +1,10 @@
 # Sorties & annonces
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-18** — Stranger Than Heaven et Ace Combat 8 ont leur démo — Progression conservée dans les deux cas ; Stranger Than Heaven sort le 15 janvier. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Company of Heroes: Definitive Edition le 11 février 2027 — Le classique de Relic modernisé sur Steam à 29,99 dollars, extensions comprises. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — En bref : Persona 3 Reload, Injustice 3, WoW: Forever, Toxic Crusaders, Lies of P — Quatre millions pour Persona 3 Reload, Injustice 3 se montrera en janvier. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Clutch, le jeu de course de Focus sur la Côte d'Azur, se laisse essayer — Par d'anciens de Forza Horizon, le 8 mars 2027 sur PS5, Xbox Series et PC. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Squadron 42 sortira le 30 juin 2027 — La campagne solo de Star Citizen a enfin une date sur Steam. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-17** — Marathon aura une « Free Starter Edition » gratuite en mars 2027 — Bungie l'associe à la mise à jour Evolved. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-17** — Mega Man: Dual Override daté au 23 avril 2027 — Sur PS5, PS4, Xbox Series, Switch 2 et Switch, avec le retour de huit Robot Masters. ([revue du jour](../2026/12/2026-12-17.md))

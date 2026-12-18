@@ -1,6 +1,8 @@
 # Consoles & hardware
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-18** — Sony n'est pas pressé de lancer la PS6 — Hiroki Totoki ne veut pas forcer la transition, la PS5 dépassant les 100 millions de ventes. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — GTA 6, plus gros lancement de l'histoire aux États-Unis, dope un novembre record — Ventes de consoles en hausse de 56 % à 1,1 milliard de dollars, Switch 2 en tête. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Panic baisse le prix de la Playdate à 199 $ — Seule console moins chère en fin d'année qu'au début. ([revue du jour](../2026/12/2026-12-17.md))
 
 - **2026-12-12** — DDR5 : cinq semaines de baisse des prix spot — Les prix de gros reculent, mais la fin de la pénurie n'est pas acquise. ([revue du jour](../2026/12/2026-12-12.md))

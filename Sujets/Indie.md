@@ -1,6 +1,12 @@
 # Jeux indépendants
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-18** — Suite : Queen's Domain atteint les 500 000 ventes — Le jeu de Freshly Baked franchit le demi-million en sept semaines environ. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Stage Fright, par le studio d'Overcooked, séduit en coopération — VGC et Nintendo Life conquis par ces énigmes façon escape game, attendues en 2027. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Une énigme de Noita aurait cédé à l'IA après sept ans — La communauté est partagée sur cette solution. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — En bref : The Long Dark 2, Caves of Qud, CONSCRIPT, Everholm — Premier gameplay de Blackfrost: The Long Dark 2 et mise à jour Switch 2 gratuite pour Caves of Qud. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — GameMaker licencie et change de modèle économique — Le moteur de nombreux succès indé se restructure. ([revue du jour](../2026/12/2026-12-18.md))
+- **2026-12-18** — Rand Miller, cocréateur de Myst, prend sa retraite — Il dirigeait Cyan depuis 1987. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Panic baisse le prix de la Playdate à 199 $ — Une « relance » permise par un partenariat avec Teenage Engineering, d'abord aux États-Unis. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-17** — Suite : Boomerang Fu retiré du Xbox Store en soutien au boycott — Après Untitled Goose Game, Celeste et TowerFall. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-17** — En bref : ReVamp sur consoles, Bless You Again daté, Raider Kid salué — Bless You Again le 26 janvier 2027 ; retour sur la création de Big Walk. ([revue du jour](../2026/12/2026-12-17.md))
