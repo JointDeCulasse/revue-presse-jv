@@ -1,6 +1,8 @@
 # Scène française
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-19** — Humankind 2 montre son climat dynamique — Huit biomes et un climat qui pèse sur les civilisations ; accès anticipé le 16 mars 2027. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Rayman Legends Retold reçoit plus de 250 correctifs — Deuxième mise à jour en moins de deux semaines, Rayman restera présent en 2027. ([revue du jour](../2026/12/2026-12-19.md))
 - **2026-12-18** — Clair Obscur remplit le Stade de France en deux jours — 80 000 places vendues pour le 29 juillet 2028, une seconde date ajoutée la veille. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — Detroit: Become Human dépasse les 20 millions de ventes — Environ cinq millions de plus en un an pour le jeu de Quantic Dream. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — Clutch, le jeu de course de Focus sur la Côte d'Azur, se laisse essayer — Maverick Games mise sur l'histoire et se passe d'IA générative. ([revue du jour](../2026/12/2026-12-18.md))

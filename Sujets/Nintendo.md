@@ -1,6 +1,9 @@
 # Nintendo
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-19** — Un Nintendo Direct pour le film Zelda le 22 décembre — Premières images à 15 h, sans information sur les jeux. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Call of Duty: Modern Warfare 4 à l'essai sur Switch 2 — Gratuit pour les abonnés Switch Online jusqu'au 21 décembre. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Dispatch bientôt sans censure sur Switch et Switch 2 — Nintendo a validé une version identique à celle des autres plateformes. ([revue du jour](../2026/12/2026-12-19.md))
 - **2026-12-18** — Japon : Professor Layton démarre en tête, la Switch 2 loin devant — 128 786 ventes physiques pour Layton, 81 532 Switch 2 écoulées en une semaine. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — En bref : Mega Man en carte-clé, Dragon Quest Monsters, Picross — Mega Man: Dual Override en Game-Key Card sur Switch 2, mise à jour gratuite pour Dragon Quest Monsters. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Bilan annuel Switch en janvier, Ridge Racer 2 et mises à jour Switch 2 — Ridge Racer 2 arrive pour la première fois sur console de salon ; RCT3 et Guardians améliorés sur Switch 2. ([revue du jour](../2026/12/2026-12-17.md))

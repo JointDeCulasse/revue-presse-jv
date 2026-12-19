@@ -1,6 +1,11 @@
 # Sorties & annonces
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-19** — Suite : 007 First Light aura une suite — IO Interactive et Amazon MGM rempilent après plus de cinq millions de ventes, avec Patrick Gibson en Bond. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Suite : la démo de Stranger Than Heaven critiquée, le patron de RGG Studio dans la tourmente — Accueil mitigé et propos polémiques de Masayoshi Yokoyama sur les fans féminines. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Suite : The Witcher 4 mise sur des quêtes secondaires plus naturelles — Une équipe entière se consacre aux contenus annexes. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Guild Wars 3 dévoile sa quatrième espèce jouable — Les Vahtis rejoignent Humains, Asuras et Kodans ; bêta à l'automne 2027. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — En bref : Outlast au cinéma, Romancing SaGa 3, Rabi x Laby — Un film Outlast se prépare avec Red Barrels. ([revue du jour](../2026/12/2026-12-19.md))
 - **2026-12-18** — Stranger Than Heaven et Ace Combat 8 ont leur démo — Progression conservée dans les deux cas ; Stranger Than Heaven sort le 15 janvier. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — Company of Heroes: Definitive Edition le 11 février 2027 — Le classique de Relic modernisé sur Steam à 29,99 dollars, extensions comprises. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — En bref : Persona 3 Reload, Injustice 3, WoW: Forever, Toxic Crusaders, Lies of P — Quatre millions pour Persona 3 Reload, Injustice 3 se montrera en janvier. ([revue du jour](../2026/12/2026-12-18.md))

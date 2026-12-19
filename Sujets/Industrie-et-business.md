@@ -1,6 +1,11 @@
 # Industrie & business
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-19** — Xbox lance un film Halo et une série Warcraft — Skydance pour Halo, Kilter Films (Jonathan Nolan, Lisa Joy) pour Warcraft. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Suite : Valve refuse les événements de démos qui voulaient remplacer le Next Fest — La vérification des jeux est engorgée, avec plus de 34 000 ajouts sur Steam en 2026. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Chine : les diffusions de GTA 6 effacées des plateformes de streaming — Retrait sur Bilibili et Douyin après la colère suscitée par un drapeau taïwanais dans le jeu. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Fortnite annule sa collaboration avec Palworld, retiré de l'Epic Games Store — Epic reconnaît une erreur, rembourse les acheteurs et leur offre le jeu. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Un dirigeant d'Epic promet des jeux façon GTA 6 conçus en quelques mois grâce à l'IA — Daniel Vogel fait démarrer son calendrier en mars 2027. ([revue du jour](../2026/12/2026-12-19.md))
 - **2026-12-18** — GTA 6, plus gros lancement de l'histoire aux États-Unis, dope un novembre record — 7,14 milliards de dollars dépensés en novembre (+31 %) selon Circana. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — Suite : Paradox aurait rendu l'IA obligatoire pour ses salariés — Selon Vertical Slice, refuser aurait des conséquences ; l'éditeur regrette le ton mais garde le cap. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Suite : EA et Savvy Games Group fusionnent officiellement en Savvy Entertainment — Le PIF réunit EA et Savvy (Scopely) sous la direction d'Andrew Wilson, sous réserve des régulateurs. ([revue du jour](../2026/12/2026-12-17.md))

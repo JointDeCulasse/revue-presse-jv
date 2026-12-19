@@ -1,6 +1,11 @@
 # Jeux indépendants
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-19** — poncle offre Vampire Party, un jeu de salon à quatre — Gratuit sur Steam jusqu'au 20 décembre, puis 1,99 dollar. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Dean Hall lance Torpedia sur sa propre boutique — Le jeu de sous-marin du créateur de DayZ arrive en accès anticipé sur Ahwoo. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Dispatch bientôt sans censure sur Switch et Switch 2 — Mise à jour validée par Nintendo, attendue après les fêtes. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — En bref : Moonblade, Peak, Bounty Sisters 2 — Un metroidvania 3D au style 3DS annoncé pour 2027 sur PC. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Suite : Valve refuse les événements de démos qui voulaient remplacer le Next Fest — Le Demo Derby aura lieu hors de Steam. ([revue du jour](../2026/12/2026-12-19.md))
 - **2026-12-18** — Suite : Queen's Domain atteint les 500 000 ventes — Le jeu de Freshly Baked franchit le demi-million en sept semaines environ. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — Stage Fright, par le studio d'Overcooked, séduit en coopération — VGC et Nintendo Life conquis par ces énigmes façon escape game, attendues en 2027. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — Une énigme de Noita aurait cédé à l'IA après sept ans — La communauté est partagée sur cette solution. ([revue du jour](../2026/12/2026-12-18.md))

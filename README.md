@@ -9,6 +9,7 @@ Archive quotidienne de l'actualité jeu vidéo, rédigée en français à partir
 
 ## Revues
 
+- [2026-12-19](2026/12/2026-12-19.md) — Une suite de 007 First Light en développement après plus de 5 millions de ventes · Xbox annonce un film Halo et une série Warcraft · Valve refuse les événements de démos qui voulaient remplacer le Next Fest
 - [2026-12-18](2026/12/2026-12-18.md) — GTA 6 signe le plus gros lancement de l'histoire aux États-Unis, novembre record à 7,14 Md$ · Sony pas pressé de lancer la PS6 · Paradox aurait rendu l'IA obligatoire pour ses salariés
 - [2026-12-17](2026/12/2026-12-17.md) — EA et Savvy Games fusionnent officiellement en Savvy Entertainment · Squadron 42 daté au 30 juin 2027 · Keighley aurait fait payer Saber pour garder KOTOR aux Game Awards
 - [2026-12-16](2026/12/2026-12-16.md) — Ubisoft confie Rayman, Prince of Persia et Beyond Good & Evil au patron de Total War · Un Nintendo Direct Metroid Ravenous le 7 janvier · 007 First Light dépasse les 5 millions de ventes

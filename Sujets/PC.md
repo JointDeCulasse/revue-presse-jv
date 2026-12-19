@@ -1,6 +1,9 @@
 # PC
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-19** — Alundra surgit sur Steam, soupçons de portage non officiel — Un mystérieux « Kawasaki Studios » crédité, l'usage de l'IA soupçonné mais non confirmé. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Destiny 2 : les projets de restauration des fans s'arrêtent — Un arrêt présenté comme volontaire après une rencontre avec Bungie. ([revue du jour](../2026/12/2026-12-19.md))
+- **2026-12-19** — Dean Hall lance Torpedia sur sa propre boutique — Ahwoo promet 85 % des revenus aux développeurs. ([revue du jour](../2026/12/2026-12-19.md))
 - **2026-12-18** — Suite : Paradox aurait rendu l'IA obligatoire pour ses salariés — Une réunion interne tendue après la polémique Crusader Kings 3. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — Company of Heroes: Definitive Edition le 11 février 2027 — Relic et Blackbird modernisent le jeu de stratégie de 2006. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-18** — Une énigme de Noita aurait cédé à l'IA après sept ans — Le code des « yeux » percé à l'aide de modèles de langage. ([revue du jour](../2026/12/2026-12-18.md))

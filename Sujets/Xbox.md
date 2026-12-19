@@ -1,6 +1,7 @@
 # Xbox
 
 Fil thématique cumulatif, l'entrée la plus récente en haut.
+- **2026-12-19** — Xbox lance un film Halo et une série Warcraft — Le partenariat avec Skydance s'élargit ; le réalisateur de Halo n'est pas connu. ([revue du jour](../2026/12/2026-12-19.md))
 - **2026-12-18** — OD, le jeu d'horreur de Kojima, entre en phase de finition — Toujours sans date ; six extensions Bethesda rejoignent le Game Pass. ([revue du jour](../2026/12/2026-12-18.md))
 - **2026-12-17** — Halo : Pierre Hintze quitte Halo Studios, un ancien de Bungie rejoint Methodical Games — Codirection Conn/Hession chez Halo Studios, CJ Cowan chez Methodical. ([revue du jour](../2026/12/2026-12-17.md))
 - **2026-12-17** — Suite : Boomerang Fu retiré du Xbox Store en soutien au boycott — Cranky Watermelon rejoint la liste des jeux indé retirés de la boutique Xbox. ([revue du jour](../2026/12/2026-12-17.md))
